@@ -1,6 +1,6 @@
 # Consecutive Cost Growth Periods
 
-*5 straight months of spending increases.*
+*The bill kept climbing. Find out when, and for how long.*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/consecutive_cost_growth_periods)
 
