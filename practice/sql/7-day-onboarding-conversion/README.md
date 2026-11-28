@@ -1,6 +1,6 @@
 # 7-Day Onboarding Conversion
 
-*Signed up Monday. Still here by Sunday?*
+*They joined the test. Did they come back within the month?*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/7_day_onboarding_conversion)
 
