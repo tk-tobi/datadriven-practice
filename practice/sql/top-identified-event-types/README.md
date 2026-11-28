@@ -1,6 +1,6 @@
 # Top Identified Event Types
 
-*The top users by events, but only the identifiable ones.*
+*Busy is easy. Busy and known is the list that matters.*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/top_identified_event_types)
 
