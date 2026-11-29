@@ -10,6 +10,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 
 | Week | Score | Rank | |
 |---|---:|---|---|
+| [Week 11: The Switchboard](./weekly/week-11-the-switchboard) | 0.9160 | #2 of 8 | [brief](https://datadriven.io/community/week-11) |
 | [Week 8: The Auction](./weekly/week-08-the-auction) | 0.9703 | #2 of 8 | [brief](https://datadriven.io/community/week-8) |
 | [Week 7: The Timetable](./weekly/week-07-the-timetable) | 0.9446 | #3 of 9 | [brief](https://datadriven.io/community/week-7) |
 | [Week 3: The Register](./weekly/week-03-the-register) | 0.9262 | #1 of 14 | [brief](https://datadriven.io/community/week-3) |
