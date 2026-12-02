@@ -338,7 +338,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Auth Endpoint Callers](./practice/sql/auth-endpoint-callers) | SQL | Medium | 2026-05-28 |
 | [Annual Pipeline Failures](./practice/sql/annual-pipeline-failures) | SQL | Easy | 2026-05-28 |
 | [Alert Hotspots by Service and Severity](./practice/sql/alert-hotspots-by-service-and-severity) | SQL | Easy | 2026-05-28 |
-| [Ad Revenue by Age Bucket](./practice/sql/ad-revenue-by-age-bucket) | SQL | Easy | 2026-05-28 |
+| [Ad Revenue by Age Bucket](./practice/sql/ad-revenue-by-age-bucket) | SQL | Medium | 2026-05-28 |
 | [Above Category Average](./practice/sql/above-category-average) | SQL | Easy | 2026-05-28 |
 | [The Character Clans](./practice/python/the-character-clans) | Python | Medium | 2026-05-26 |
 | [The Odd Extractor](./practice/python/the-odd-extractor) | Python | Easy | 2026-05-26 |
