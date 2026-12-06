@@ -2,7 +2,7 @@
 
 *The five priciest electronics.*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/high_value_electronics)
+[Spark · Hard · on DataDriven](https://datadriven.io/problems/high_value_electronics)
 
 ## How it went
 
