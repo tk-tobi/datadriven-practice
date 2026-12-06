@@ -111,7 +111,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Rename Keys](./practice/python/rename-keys) | Python | Medium | 2026-09-01 |
 | [The Gap Between Neighbors](./practice/sql/the-gap-between-neighbors) | SQL | Hard | 2026-09-01 |
 | [Max Value Per Location](./practice/sql/max-value-per-location) | SQL | Easy | 2026-09-01 |
-| [High-Value Electronics](./practice/sql/high-value-electronics) | SQL | Easy | 2026-09-01 |
+| [High-Value Electronics](./practice/sql/high-value-electronics) | SQL | Hard | 2026-09-01 |
 | [What's in a Name](./practice/sql/what-s-in-a-name) | SQL | Hard | 2026-09-01 |
 | [Twice Over](./practice/sql/twice-over) | SQL | Medium | 2026-09-01 |
 | [The Well-Defended Borders](./practice/sql/the-well-defended-borders) | SQL | Medium | 2026-08-25 |
