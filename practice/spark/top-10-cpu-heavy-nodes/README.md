@@ -2,7 +2,7 @@
 
 *The 10 hungriest nodes.*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/top_10_cpu_heavy_nodes)
+[Spark · Easy · on DataDriven](https://datadriven.io/problems/top_10_cpu_heavy_nodes)
 
 ## How it went
 
