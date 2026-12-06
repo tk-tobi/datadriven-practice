@@ -89,7 +89,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [The Token Census](./practice/sql/the-token-census) | SQL | Easy | 2026-11-10 |
 | [Regional Status](./practice/sql/regional-status) | SQL | Easy | 2026-11-10 |
 | [Find Deploy Authors](./practice/spark/find-deploy-authors) | Spark | Easy | 2026-11-09 |
-| [Daily and Weekly Active Users](./practice/sql/daily-and-weekly-active-users) | SQL | Easy | 2026-11-09 |
+| [Daily and Weekly Active Users](./practice/sql/daily-and-weekly-active-users) | SQL | Medium | 2026-11-09 |
 | [Session Logins Dec 13 to 19](./practice/sql/session-logins-dec-13-to-19) | SQL | Easy | 2026-11-09 |
 | [Every Door They Opened](./practice/sql/every-door-they-opened) | SQL | Hard | 2026-11-08 |
 | [Break Through](./practice/sql/break-through) | SQL | Hard | 2026-11-08 |
