@@ -264,7 +264,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Long Messages](./practice/sql/long-messages) | SQL | Medium | 2026-07-04 |
 | [Against the Clock](./practice/sql/against-the-clock) | SQL | Easy | 2026-07-04 |
 | [The Unbroken Line](./practice/python/the-unbroken-line) | Python | Medium | 2026-07-04 |
-| [Time Served](./practice/sql/time-served) | SQL | Hard | 2026-07-04 |
+| [Time Served](./practice/sql/time-served) | SQL | Medium | 2026-07-04 |
 | [Provider Cost Change H1](./practice/sql/provider-cost-change-h1) | SQL | Medium | 2026-07-04 |
 | [Activity Histogram](./practice/sql/activity-histogram) | SQL | Easy | 2026-07-04 |
 | [Where the Buck Stops](./practice/python/where-the-buck-stops) | Python | Medium | 2026-07-04 |
