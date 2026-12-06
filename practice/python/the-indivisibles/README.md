@@ -2,7 +2,7 @@
 
 *Numbers that yield only to themselves.*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_indivisibles)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/the_indivisibles)
 
 ## How it went
 
