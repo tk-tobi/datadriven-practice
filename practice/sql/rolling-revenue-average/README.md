@@ -2,7 +2,7 @@
 
 *Smooth out the revenue bumps. The trend matters more.*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/rolling_revenue_average)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/rolling_revenue_average)
 
 ## How it went
 
