@@ -2,7 +2,7 @@
 
 *Busy is easy. Busy and known is the list that matters.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/top_identified_event_types)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/top_identified_event_types)
 
 ## How it went
 
