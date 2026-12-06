@@ -66,7 +66,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [US-East KV Store Entries](./practice/spark/us-east-kv-store-entries) | Spark | Easy | 2026-11-10 |
 | [High Volume Batch Jobs](./practice/spark/high-volume-batch-jobs) | Spark | Easy | 2026-11-10 |
 | [Longest Running Pipeline](./practice/spark/longest-running-pipeline) | Spark | Medium | 2026-11-10 |
-| [Low Throughput Pipelines](./practice/spark/low-throughput-pipelines) | Spark | Easy | 2026-11-10 |
+| [Low Throughput Pipelines](./practice/spark/low-throughput-pipelines) | Spark | Medium | 2026-11-10 |
 | [Top 10 CPU-Heavy Nodes](./practice/spark/top-10-cpu-heavy-nodes) | Spark | Easy | 2026-11-10 |
 | [Largest Single Cloud Cost](./practice/spark/largest-single-cloud-cost) | Spark | Medium | 2026-11-10 |
 | [High-Value Electronics](./practice/spark/high-value-electronics) | Spark | Hard | 2026-11-10 |
