@@ -2,7 +2,7 @@
 
 *Every bracket you open is a promise. Check that the parser keeps all of them.*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/closing_time)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/closing_time)
 
 ## How it went
 
