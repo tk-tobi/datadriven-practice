@@ -277,7 +277,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [The Seventh Day](./practice/sql/the-seventh-day) | SQL | Medium | 2026-07-03 |
 | [The Balance Always Reconciles](./practice/data_modeling/the-balance-always-reconciles) | Data Modeling | Easy | 2026-06-29 |
 | [First Light](./practice/sql/first-light) | SQL | Medium | 2026-06-28 |
-| [No Vacancy](./practice/python/no-vacancy) | Python | Hard | 2026-06-27 |
+| [No Vacancy](./practice/python/no-vacancy) | Python | Medium | 2026-06-27 |
 | [Back to Back](./practice/python/back-to-back) | Python | Medium | 2026-06-27 |
 | [The Throttle Wall](./practice/python/the-throttle-wall) | Python | Hard | 2026-06-27 |
 | [The Dependency Resolver](./practice/python/the-dependency-resolver) | Python | Hard | 2026-06-26 |

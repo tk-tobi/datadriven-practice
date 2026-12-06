@@ -2,7 +2,7 @@
 
 *Every booking needs a room. Find the busiest moment.*
 
-[Python · Hard · on DataDriven](https://datadriven.io/problems/no_vacancy)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/no_vacancy)
 
 ## How it went
 
