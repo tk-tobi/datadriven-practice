@@ -2,7 +2,7 @@
 
 *Some runs carry the load. Every one of them counts.*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/high_volume_batch_jobs)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/high_volume_batch_jobs)
 
 ## How it went
 
