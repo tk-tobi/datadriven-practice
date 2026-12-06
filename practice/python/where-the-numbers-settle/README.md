@@ -2,7 +2,7 @@
 
 *The answer moves with the data.*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/where_the_numbers_settle)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/where_the_numbers_settle)
 
 ## How it went
 
