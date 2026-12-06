@@ -153,7 +153,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Who Came First](./practice/python/who-came-first) | Python | Easy | 2026-08-14 |
 | [The First Encounter](./practice/python/the-first-encounter) | Python | Easy | 2026-08-14 |
 | [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Easy | 2026-08-14 |
-| [By What They Answer To](./practice/python/by-what-they-answer-to) | Python | Medium | 2026-08-13 |
+| [By What They Answer To](./practice/python/by-what-they-answer-to) | Python | Easy | 2026-08-13 |
 | [Who's Holding Up Traffic](./practice/sql/who-s-holding-up-traffic) | SQL | Hard | 2026-08-13 |
 | [Normalization Tradeoffs in Practice](./practice/sql/normalization-tradeoffs-in-practice) | SQL | Easy | 2026-08-13 |
 | [Back From the Brink](./practice/sql/back-from-the-brink) | SQL | Medium | 2026-08-12 |
