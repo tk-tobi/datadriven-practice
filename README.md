@@ -329,7 +329,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [The Fallback Layer](./practice/python/the-fallback-layer) | Python | Easy | 2026-06-08 |
 | [Char Profile](./practice/python/char-profile) | Python | Medium | 2026-06-08 |
 | [Active Campaigns](./practice/sql/active-campaigns) | SQL | Easy | 2026-06-08 |
-| [Where the Money Burns](./practice/sql/where-the-money-burns) | SQL | Medium | 2026-06-08 |
+| [Where the Money Burns](./practice/sql/where-the-money-burns) | SQL | Easy | 2026-06-08 |
 | [Average Node CPU by Region](./practice/sql/average-node-cpu-by-region) | SQL | Easy | 2026-05-28 |
 | [Where the Line Breaks](./practice/python/where-the-line-breaks) | Python | Hard | 2026-05-28 |
 | [Batch Records](./practice/python/batch-records) | Python | Easy | 2026-05-28 |
