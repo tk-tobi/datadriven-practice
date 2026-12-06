@@ -2,7 +2,7 @@
 
 *Some teams champion the flag. Others would kill it.*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/love_and_loathing)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/love_and_loathing)
 
 ## How it went
 
