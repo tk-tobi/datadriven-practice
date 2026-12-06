@@ -313,7 +313,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Ghosts in the Campaign](./practice/sql/ghosts-in-the-campaign) | SQL | Easy | 2026-06-10 |
 | [Roll Call](./practice/sql/roll-call) | SQL | Easy | 2026-06-10 |
 | [No Gaps](./practice/sql/no-gaps) | SQL | Easy | 2026-06-10 |
-| [Return on a Glance](./practice/sql/return-on-a-glance) | SQL | Easy | 2026-06-10 |
+| [Return on a Glance](./practice/sql/return-on-a-glance) | SQL | Medium | 2026-06-10 |
 | [All Told](./practice/python/all-told) | Python | Easy | 2026-06-09 |
 | [Column Range](./practice/python/column-range) | Python | Easy | 2026-06-09 |
 | [High Water Mark](./practice/python/high-water-mark) | Python | Easy | 2026-06-09 |
