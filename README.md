@@ -22,7 +22,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 |---|---|---|---|
 | [Services With Most Checks in 2025](./practice/spark/services-with-most-checks-in-year-1) | Spark | Hard | 2026-11-17 |
 | [The Shape of a User](./practice/spark/the-shape-of-a-user) | Spark | Medium | 2026-11-16 |
-| [Slow Production Deploys](./practice/spark/slow-production-deploys) | Spark | Easy | 2026-11-15 |
+| [Slow Production Deploys](./practice/spark/slow-production-deploys) | Spark | Medium | 2026-11-15 |
 | [Completion Rate](./practice/spark/completion-rate) | Spark | Hard | 2026-11-13 |
 | [Proof of Presence](./practice/spark/proof-of-presence) | Spark | Hard | 2026-11-13 |
 | [Content Types by Creator](./practice/spark/content-types-by-creator) | Spark | Easy | 2026-11-13 |

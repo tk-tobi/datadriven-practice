@@ -2,7 +2,7 @@
 
 *Production deploys that took way too long.*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/slow_production_deploys)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/slow_production_deploys)
 
 ## How it went
 
