@@ -2,7 +2,7 @@
 
 *They all start the same way. How far?*
 
-[Python · Hard · on DataDriven](https://datadriven.io/problems/where_they_part)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/where_they_part)
 
 ## How it went
 
