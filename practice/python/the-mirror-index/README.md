@@ -2,7 +2,7 @@
 
 *Every value remembers who pointed to it.*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_mirror_index)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/the_mirror_index)
 
 ## How it went
 
