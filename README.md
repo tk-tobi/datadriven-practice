@@ -305,7 +305,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Annual Cloud Spend](./practice/sql/annual-cloud-spend) | SQL | Easy | 2026-06-12 |
 | [Turned Away](./practice/sql/turned-away) | SQL | Medium | 2026-06-12 |
 | [Campaigns With Most Clicks](./practice/sql/campaigns-with-most-clicks) | SQL | Medium | 2026-06-12 |
-| [Builds per Author per Branch](./practice/sql/builds-per-author-per-branch) | SQL | Medium | 2026-06-12 |
+| [Builds per Author per Branch](./practice/sql/builds-per-author-per-branch) | SQL | Easy | 2026-06-12 |
 | [Busy Authors](./practice/sql/busy-authors) | SQL | Hard | 2026-06-12 |
 | [Budget-Friendly Products](./practice/sql/budget-friendly-products) | SQL | Easy | 2026-06-12 |
 | [Big Spenders](./practice/sql/big-spenders) | SQL | Easy | 2026-06-12 |
