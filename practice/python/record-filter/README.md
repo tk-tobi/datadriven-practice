@@ -2,7 +2,7 @@
 
 *Some records belong. Others do not.*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/record_filter)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/record_filter)
 
 ## How it went
 
