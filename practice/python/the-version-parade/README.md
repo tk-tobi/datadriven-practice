@@ -2,7 +2,7 @@
 
 *1.0 before 2.0. Don't let the dots confuse you.*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_version_parade)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/the_version_parade)
 
 ## How it went
 
