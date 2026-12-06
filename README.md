@@ -303,7 +303,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [10 Lowest Uptime Services](./practice/sql/10-lowest-uptime-services) | SQL | Medium | 2026-06-12 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Easy | 2026-06-12 |
 | [Annual Cloud Spend](./practice/sql/annual-cloud-spend) | SQL | Easy | 2026-06-12 |
-| [Turned Away](./practice/sql/turned-away) | SQL | Medium | 2026-06-12 |
+| [Turned Away](./practice/sql/turned-away) | SQL | Hard | 2026-06-12 |
 | [Campaigns With Most Clicks](./practice/sql/campaigns-with-most-clicks) | SQL | Easy | 2026-06-12 |
 | [Builds per Author per Branch](./practice/sql/builds-per-author-per-branch) | SQL | Easy | 2026-06-12 |
 | [Busy Authors](./practice/sql/busy-authors) | SQL | Hard | 2026-06-12 |
