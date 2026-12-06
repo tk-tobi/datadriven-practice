@@ -2,7 +2,7 @@
 
 *Two databases. One direction. No data left behind.*
 
-[Pipeline Architecture · Medium · on DataDriven](https://datadriven.io/problems/all_at_once)
+[Pipeline Architecture · Easy · on DataDriven](https://datadriven.io/problems/all_at_once)
 
 ## How it went
 

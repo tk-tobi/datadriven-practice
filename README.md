@@ -44,7 +44,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Monthly Running Total](./practice/spark/monthly-running-total) | Spark | Medium | 2026-11-11 |
 | [Feature Flag Engagement Impact](./practice/spark/feature-flag-engagement-impact) | Spark | Hard | 2026-11-11 |
 | [Session Page View Distance](./practice/sql/session-page-view-distance) | SQL | Hard | 2026-11-11 |
-| [All at Once](./practice/pipeline_architecture/all-at-once) | Pipeline Architecture | Medium | 2026-11-11 |
+| [All at Once](./practice/pipeline_architecture/all-at-once) | Pipeline Architecture | Easy | 2026-11-11 |
 | [Where the Numbers Settle](./practice/python/where-the-numbers-settle) | Python | Hard | 2026-11-11 |
 | [Where They Part](./practice/python/where-they-part) | Python | Medium | 2026-11-11 |
 | [Corner to Corner](./practice/python/corner-to-corner) | Python | Easy | 2026-11-11 |
