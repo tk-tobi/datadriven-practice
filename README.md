@@ -96,7 +96,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Rapid Retry Detection](./practice/sql/rapid-retry-detection) | SQL | Medium | 2026-10-14 |
 | [Across the Aisles](./practice/sql/across-the-aisles) | SQL | Hard | 2026-10-11 |
 | [Three Lowest Distinct Cloud Cost Amounts](./practice/sql/three-lowest-distinct-cloud-cost-amounts) | SQL | Easy | 2026-10-09 |
-| [Full Funnel](./practice/sql/full-funnel) | SQL | Hard | 2026-10-09 |
+| [Full Funnel](./practice/sql/full-funnel) | SQL | Medium | 2026-10-09 |
 | [The Subscription Ghost](./practice/sql/the-subscription-ghost) | SQL | Hard | 2026-10-08 |
 | [The Spaces Between](./practice/python/the-spaces-between) | Python | Hard | 2026-09-27 |
 | [Service Alert Frequency](./practice/sql/service-alert-frequency) | SQL | Medium | 2026-09-27 |
