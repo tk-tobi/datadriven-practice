@@ -2,7 +2,7 @@
 
 *Not every region closes orders cleanly. The percentages tell the story.*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/completion_rate)
+[Spark · Hard · on DataDriven](https://datadriven.io/problems/completion_rate)
 
 ## How it went
 
