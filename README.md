@@ -82,7 +82,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Average Compensation by Department and Status](./practice/sql/average-compensation-by-department-and-status) | SQL | Medium | 2026-11-10 |
 | [Where Users Linger](./practice/sql/where-users-linger) | SQL | Easy | 2026-11-10 |
 | [The Blast Radius](./practice/sql/the-blast-radius) | SQL | Medium | 2026-11-10 |
-| [Where the Fleet Lives](./practice/sql/where-the-fleet-lives) | SQL | Medium | 2026-11-10 |
+| [Where the Fleet Lives](./practice/sql/where-the-fleet-lives) | SQL | Hard | 2026-11-10 |
 | [The Stable and the Restless](./practice/sql/the-stable-and-the-restless) | SQL | Hard | 2026-11-10 |
 | [Users With Purchase Events](./practice/sql/users-with-purchase-events) | SQL | Easy | 2026-11-10 |
 | [Top Metric Values](./practice/sql/top-metric-values) | SQL | Easy | 2026-11-10 |
