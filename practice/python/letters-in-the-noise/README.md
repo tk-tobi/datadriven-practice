@@ -2,7 +2,7 @@
 
 *Case and punctuation are distractions. Find what each letter really weighs.*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/letters_in_the_noise)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/letters_in_the_noise)
 
 ## How it went
 
