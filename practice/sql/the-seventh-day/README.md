@@ -2,7 +2,7 @@
 
 *Day one was promising. Day seven tells the truth.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_seventh_day)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_seventh_day)
 
 ## How it went
 
