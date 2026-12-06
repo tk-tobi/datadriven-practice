@@ -2,7 +2,7 @@
 
 *Old names out. New names in.*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/rename_keys)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/rename_keys)
 
 ## How it went
 
