@@ -2,7 +2,7 @@
 
 *Status changed. How long was it actually up?*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/service_uptime_minutes)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/service_uptime_minutes)
 
 ## How it went
 
