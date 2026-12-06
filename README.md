@@ -317,7 +317,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [All Told](./practice/python/all-told) | Python | Easy | 2026-06-09 |
 | [Column Range](./practice/python/column-range) | Python | Easy | 2026-06-09 |
 | [High Water Mark](./practice/python/high-water-mark) | Python | Easy | 2026-06-09 |
-| [Find Mode](./practice/python/find-mode) | Python | Medium | 2026-06-09 |
+| [Find Mode](./practice/python/find-mode) | Python | Easy | 2026-06-09 |
 | [Above Average](./practice/sql/above-average) | SQL | Medium | 2026-06-09 |
 | [Average Sessions Per User](./practice/sql/average-sessions-per-user) | SQL | Easy | 2026-06-09 |
 | [Alert Count by Severity Tier](./practice/sql/alert-count-by-severity-tier) | SQL | Easy | 2026-06-09 |
