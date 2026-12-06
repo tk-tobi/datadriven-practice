@@ -220,7 +220,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [The Standings](./practice/sql/the-standings) | SQL | Medium | 2026-07-23 |
 | [Team Cost Allocation Comparison](./practice/sql/team-cost-allocation-comparison) | SQL | Hard | 2026-07-23 |
 | [7-Day Onboarding Conversion](./practice/sql/7-day-onboarding-conversion) | SQL | Hard | 2026-07-22 |
-| [Active User Penetration Rate](./practice/sql/active-user-penetration-rate) | SQL | Hard | 2026-07-22 |
+| [Active User Penetration Rate](./practice/sql/active-user-penetration-rate) | SQL | Medium | 2026-07-22 |
 | [The Notification That Paid Off](./practice/sql/the-notification-that-paid-off) | SQL | Easy | 2026-07-22 |
 | [Service Uptime Minutes](./practice/sql/service-uptime-minutes) | SQL | Hard | 2026-07-22 |
 | [The Full Picture](./practice/sql/the-full-picture) | SQL | Hard | 2026-07-22 |

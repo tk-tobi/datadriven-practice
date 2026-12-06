@@ -2,7 +2,7 @@
 
 *How much of the user base is actually alive?*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/active_user_penetration_rate)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/active_user_penetration_rate)
 
 ## How it went
 
