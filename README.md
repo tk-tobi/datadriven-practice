@@ -335,7 +335,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Batch Records](./practice/python/batch-records) | Python | Medium | 2026-05-28 |
 | [Birds of a Feather](./practice/python/birds-of-a-feather) | Python | Medium | 2026-05-28 |
 | [The Ones That Count](./practice/python/the-ones-that-count) | Python | Easy | 2026-05-28 |
-| [Auth Endpoint Callers](./practice/sql/auth-endpoint-callers) | SQL | Medium | 2026-05-28 |
+| [Auth Endpoint Callers](./practice/sql/auth-endpoint-callers) | SQL | Easy | 2026-05-28 |
 | [Annual Pipeline Failures](./practice/sql/annual-pipeline-failures) | SQL | Medium | 2026-05-28 |
 | [Alert Hotspots by Service and Severity](./practice/sql/alert-hotspots-by-service-and-severity) | SQL | Easy | 2026-05-28 |
 | [Ad Revenue by Age Bucket](./practice/sql/ad-revenue-by-age-bucket) | SQL | Easy | 2026-05-28 |
