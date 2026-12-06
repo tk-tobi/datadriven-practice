@@ -235,7 +235,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [The Fault Lines](./practice/sql/the-fault-lines) | SQL | Medium | 2026-07-20 |
 | [Loaded Dice](./practice/sql/loaded-dice) | SQL | Hard | 2026-07-20 |
 | [Smooth Latency](./practice/sql/smooth-latency) | SQL | Medium | 2026-07-19 |
-| [The Path Not Taken](./practice/sql/the-path-not-taken) | SQL | Hard | 2026-07-19 |
+| [The Path Not Taken](./practice/sql/the-path-not-taken) | SQL | Medium | 2026-07-19 |
 | [Spend and Rank](./practice/sql/spend-and-rank) | SQL | Easy | 2026-07-19 |
 | [Idle Team Members](./practice/sql/idle-team-members) | SQL | Easy | 2026-07-19 |
 | [Where The Rows Go](./practice/sql/where-the-rows-go) | SQL | Hard | 2026-07-19 |
