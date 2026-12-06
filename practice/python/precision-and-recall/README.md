@@ -2,7 +2,7 @@
 
 *Precision and recall. Both matter.*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/precision_and_recall)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/precision_and_recall)
 
 ## How it went
 
