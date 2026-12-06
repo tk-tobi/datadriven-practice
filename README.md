@@ -166,7 +166,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Top 2 Busiest API Slots](./practice/sql/top-2-busiest-api-slots) | SQL | Medium | 2026-08-11 |
 | [Servers Returning to Origin](./practice/sql/servers-returning-to-origin) | SQL | Medium | 2026-08-11 |
 | [Unmatched Categories](./practice/sql/unmatched-categories) | SQL | Easy | 2026-08-10 |
-| [The Switchboard](./practice/sql/the-switchboard) | SQL | Medium | 2026-08-10 |
+| [The Switchboard](./practice/sql/the-switchboard) | SQL | Hard | 2026-08-10 |
 | [Rolling Revenue Average](./practice/sql/rolling-revenue-average) | SQL | Medium | 2026-08-10 |
 | [Tipping Points](./practice/sql/tipping-points) | SQL | Medium | 2026-08-10 |
 | [Running Tab](./practice/sql/running-tab) | SQL | Hard | 2026-08-10 |

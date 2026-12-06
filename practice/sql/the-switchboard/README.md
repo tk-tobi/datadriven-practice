@@ -2,7 +2,7 @@
 
 *On or off. Every flag at a glance.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_switchboard)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_switchboard)
 
 ## How it went
 
