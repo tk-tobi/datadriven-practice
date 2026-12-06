@@ -2,7 +2,7 @@
 
 *The message went out to thousands. A smaller number actually bit.*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_notification_that_paid_off)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_notification_that_paid_off)
 
 ## How it went
 
