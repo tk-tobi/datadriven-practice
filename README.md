@@ -160,7 +160,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Daily Session and User Counts](./practice/sql/daily-session-and-user-counts) | SQL | Medium | 2026-08-11 |
 | [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-08-11 |
 | [Tokens With Non-Read Scope Prefix](./practice/sql/tokens-with-non-read-scope-prefix) | SQL | Medium | 2026-08-11 |
-| [The Longest Take](./practice/sql/the-longest-take) | SQL | Easy | 2026-08-11 |
+| [The Longest Take](./practice/sql/the-longest-take) | SQL | Hard | 2026-08-11 |
 | [Top Repos by Successful Builds](./practice/sql/top-repos-by-successful-builds) | SQL | Easy | 2026-08-11 |
 | [Top Performing Models](./practice/sql/top-performing-models) | SQL | Medium | 2026-08-11 |
 | [Top 2 Busiest API Slots](./practice/sql/top-2-busiest-api-slots) | SQL | Hard | 2026-08-11 |
