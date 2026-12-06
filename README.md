@@ -36,7 +36,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Non-Trivial Fatal Errors](./practice/sql/non-trivial-fatal-errors) | SQL | Medium | 2026-11-11 |
 | [The Shape of the Year](./practice/sql/the-shape-of-the-year) | SQL | Medium | 2026-11-11 |
 | [Repeat Offenders of the Search Bar](./practice/spark/repeat-offenders-of-the-search-bar) | Spark | Easy | 2026-11-11 |
-| [Repeat Offenders of the Search Bar](./practice/sql/repeat-offenders-of-the-search-bar) | SQL | Easy | 2026-11-11 |
+| [Repeat Offenders of the Search Bar](./practice/sql/repeat-offenders-of-the-search-bar) | SQL | Medium | 2026-11-11 |
 | [The Steady Few](./practice/spark/the-steady-few) | Spark | Medium | 2026-11-11 |
 | [The Steady Few](./practice/sql/the-steady-few) | SQL | Medium | 2026-11-11 |
 | [The First Door](./practice/spark/the-first-door) | Spark | Medium | 2026-11-11 |
