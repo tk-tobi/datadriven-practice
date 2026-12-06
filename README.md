@@ -272,7 +272,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [The Dormant Accounts](./practice/sql/the-dormant-accounts) | SQL | Easy | 2026-07-03 |
 | [One Door Each](./practice/data_modeling/one-door-each) | Data Modeling | Medium | 2026-07-03 |
 | [Above the Fold](./practice/sql/above-the-fold) | SQL | Hard | 2026-07-03 |
-| [Build Success Rate by Trigger](./practice/sql/build-success-rate-by-trigger) | SQL | Medium | 2026-07-03 |
+| [Build Success Rate by Trigger](./practice/sql/build-success-rate-by-trigger) | SQL | Easy | 2026-07-03 |
 | [Error Severity Buckets](./practice/sql/error-severity-buckets) | SQL | Hard | 2026-07-03 |
 | [The Seventh Day](./practice/sql/the-seventh-day) | SQL | Hard | 2026-07-03 |
 | [The Balance Always Reconciles](./practice/data_modeling/the-balance-always-reconciles) | Data Modeling | Medium | 2026-06-29 |
