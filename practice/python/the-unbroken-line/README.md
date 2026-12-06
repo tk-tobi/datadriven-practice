@@ -2,7 +2,7 @@
 
 *The longest stretch that never repeats itself.*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_unbroken_line)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/the_unbroken_line)
 
 ## How it went
 
