@@ -77,7 +77,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Welcome Wagon](./practice/spark/welcome-wagon) | Spark | Easy | 2026-11-10 |
 | [Ship It or Skip It](./practice/spark/ship-it-or-skip-it) | Spark | Easy | 2026-11-10 |
 | [User Devices](./practice/spark/user-devices) | Spark | Medium | 2026-11-10 |
-| [The Conversion Story](./practice/sql/the-conversion-story) | SQL | Medium | 2026-11-10 |
+| [The Conversion Story](./practice/sql/the-conversion-story) | SQL | Hard | 2026-11-10 |
 | [Actually Available](./practice/sql/actually-available) | SQL | Easy | 2026-11-10 |
 | [Average Compensation by Department and Status](./practice/sql/average-compensation-by-department-and-status) | SQL | Hard | 2026-11-10 |
 | [Where Users Linger](./practice/sql/where-users-linger) | SQL | Hard | 2026-11-10 |
