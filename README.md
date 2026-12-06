@@ -128,7 +128,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Distinct Product Categories](./practice/sql/distinct-product-categories) | SQL | Easy | 2026-08-25 |
 | [Content Types by Creator](./practice/sql/content-types-by-creator) | SQL | Easy | 2026-08-25 |
 | [Service Roll Call](./practice/sql/service-roll-call) | SQL | Easy | 2026-08-25 |
-| [Recent Price Drops](./practice/sql/recent-price-drops) | SQL | Medium | 2026-08-23 |
+| [Recent Price Drops](./practice/sql/recent-price-drops) | SQL | Hard | 2026-08-23 |
 | [The Long Way Back](./practice/sql/the-long-way-back) | SQL | Hard | 2026-08-23 |
 | [Three That Hold](./practice/python/three-that-hold) | Python | Medium | 2026-08-19 |
 | [The Lone Character](./practice/python/the-lone-character) | Python | Easy | 2026-08-19 |
