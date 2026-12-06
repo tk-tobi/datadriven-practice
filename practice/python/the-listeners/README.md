@@ -2,7 +2,7 @@
 
 *Subscribers show up, listen, and sometimes leave.*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_listeners)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/the_listeners)
 
 ## How it went
 

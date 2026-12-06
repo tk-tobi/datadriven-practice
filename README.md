@@ -286,7 +286,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Category Sales Summary](./practice/sql/category-sales-summary) | SQL | Easy | 2026-06-23 |
 | [Category Census](./practice/sql/category-census) | SQL | Easy | 2026-06-23 |
 | [The Mirror Index](./practice/python/the-mirror-index) | Python | Easy | 2026-06-22 |
-| [The Listeners](./practice/python/the-listeners) | Python | Medium | 2026-06-20 |
+| [The Listeners](./practice/python/the-listeners) | Python | Hard | 2026-06-20 |
 | [The Event Bucketer](./practice/python/the-event-bucketer) | Python | Easy | 2026-06-20 |
 | [The Forward Fill](./practice/python/the-forward-fill) | Python | Easy | 2026-06-20 |
 | [The Long Run](./practice/python/the-long-run) | Python | Medium | 2026-06-19 |
