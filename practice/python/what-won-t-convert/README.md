@@ -2,7 +2,7 @@
 
 *Some values become numbers. The rest become nothing.*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/what_won_t_convert)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/what_won_t_convert)
 
 ## How it went
 
