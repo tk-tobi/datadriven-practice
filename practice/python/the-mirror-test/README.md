@@ -2,7 +2,7 @@
 
 *Check if a string reads the same forwards and backwards.*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_mirror_test)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/the_mirror_test)
 
 ## How it went
 

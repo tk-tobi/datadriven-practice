@@ -173,7 +173,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [The Widest Net](./practice/sql/the-widest-net) | SQL | Medium | 2026-08-10 |
 | [The Gate Keeper](./practice/python/the-gate-keeper) | Python | Easy | 2026-08-09 |
 | [Closing Time](./practice/python/closing-time) | Python | Easy | 2026-08-09 |
-| [The Mirror Test](./practice/python/the-mirror-test) | Python | Easy | 2026-08-07 |
+| [The Mirror Test](./practice/python/the-mirror-test) | Python | Medium | 2026-08-07 |
 | [The Merge](./practice/python/the-merge) | Python | Easy | 2026-08-07 |
 | [The List Merger](./practice/python/the-list-merger) | Python | Easy | 2026-08-07 |
 | [The Code Expander](./practice/python/the-code-expander) | Python | Easy | 2026-08-07 |
