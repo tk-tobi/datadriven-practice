@@ -118,7 +118,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Early 2026 Data Pipelines](./practice/sql/early-year-data-pipelines) | SQL | Easy | 2026-08-25 |
 | [What Won't Convert](./practice/python/what-won-t-convert) | Python | Easy | 2026-08-25 |
 | [The Last Known Good](./practice/python/the-last-known-good) | Python | Medium | 2026-08-25 |
-| [The Dominant Signal](./practice/python/the-dominant-signal) | Python | Easy | 2026-08-25 |
+| [The Dominant Signal](./practice/python/the-dominant-signal) | Python | Medium | 2026-08-25 |
 | [The Apprentices Still in the Forge](./practice/sql/the-apprentices-still-in-the-forge) | SQL | Easy | 2026-08-25 |
 | [Parse Log Line](./practice/python/parse-log-line) | Python | Medium | 2026-08-25 |
 | [Heavy Namespaces](./practice/sql/heavy-namespaces) | SQL | Easy | 2026-08-25 |
