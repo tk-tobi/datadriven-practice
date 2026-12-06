@@ -189,7 +189,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Going Once](./practice/sql/going-once) | SQL | Medium | 2026-08-07 |
 | [Off Target](./practice/sql/off-target) | SQL | Medium | 2026-08-07 |
 | [The Long Tail](./practice/sql/the-long-tail) | SQL | Medium | 2026-08-07 |
-| [The Quiet Middle](./practice/sql/the-quiet-middle) | SQL | Easy | 2026-08-07 |
+| [The Quiet Middle](./practice/sql/the-quiet-middle) | SQL | Medium | 2026-08-07 |
 | [Top 10 Batch Jobs](./practice/sql/top-10-batch-jobs) | SQL | Medium | 2026-08-07 |
 | [Spending Range](./practice/sql/spending-range) | SQL | Hard | 2026-08-06 |
 | [The Roads In](./practice/sql/the-roads-in) | SQL | Easy | 2026-08-06 |
