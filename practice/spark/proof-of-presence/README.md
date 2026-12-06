@@ -2,7 +2,7 @@
 
 *Two-factor sent. How many confirmed?*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/proof_of_presence)
+[Spark · Hard · on DataDriven](https://datadriven.io/problems/proof_of_presence)
 
 ## How it went
 
