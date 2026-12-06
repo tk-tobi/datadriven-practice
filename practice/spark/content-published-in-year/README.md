@@ -2,7 +2,7 @@
 
 *Published back then. Still relevant?*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/content_published_in_year)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/content_published_in_year)
 
 ## How it went
 
