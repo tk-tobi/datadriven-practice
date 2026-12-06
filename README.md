@@ -87,7 +87,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Users With Purchase Events](./practice/sql/users-with-purchase-events) | SQL | Easy | 2026-11-10 |
 | [Top Metric Values](./practice/sql/top-metric-values) | SQL | Easy | 2026-11-10 |
 | [The Token Census](./practice/sql/the-token-census) | SQL | Easy | 2026-11-10 |
-| [Regional Status](./practice/sql/regional-status) | SQL | Easy | 2026-11-10 |
+| [Regional Status](./practice/sql/regional-status) | SQL | Hard | 2026-11-10 |
 | [Find Deploy Authors](./practice/spark/find-deploy-authors) | Spark | Easy | 2026-11-09 |
 | [Daily and Weekly Active Users](./practice/sql/daily-and-weekly-active-users) | SQL | Medium | 2026-11-09 |
 | [Session Logins Dec 13 to 19](./practice/sql/session-logins-dec-13-to-19) | SQL | Easy | 2026-11-09 |
