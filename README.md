@@ -248,7 +248,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Chain of Command](./practice/sql/chain-of-command) | SQL | Hard | 2026-07-18 |
 | [Extreme Category Totals](./practice/sql/extreme-category-totals) | SQL | Medium | 2026-07-18 |
 | [Spending Velocity](./practice/sql/spending-velocity) | SQL | Medium | 2026-07-17 |
-| [Ghost Products](./practice/sql/ghost-products) | SQL | Medium | 2026-07-17 |
+| [Ghost Products](./practice/sql/ghost-products) | SQL | Easy | 2026-07-17 |
 | [Both Ends of the Pipe](./practice/sql/both-ends-of-the-pipe) | SQL | Medium | 2026-07-17 |
 | [The Budget Line](./practice/sql/the-budget-line) | SQL | Hard | 2026-07-17 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-07-17 |
