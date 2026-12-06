@@ -255,7 +255,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [First Arrivals](./practice/sql/first-arrivals) | SQL | Medium | 2026-07-16 |
 | [Cache Efficiency](./practice/sql/cache-efficiency) | SQL | Hard | 2026-07-16 |
 | [The Cloud Bill](./practice/sql/the-cloud-bill) | SQL | Medium | 2026-07-15 |
-| [Beyond the Signup](./practice/sql/beyond-the-signup) | SQL | Medium | 2026-07-15 |
+| [Beyond the Signup](./practice/sql/beyond-the-signup) | SQL | Hard | 2026-07-15 |
 | [Above Average Product Prices](./practice/sql/above-average-product-prices) | SQL | Hard | 2026-07-15 |
 | [Above Average Interactions](./practice/sql/above-average-interactions) | SQL | Medium | 2026-07-15 |
 | [Retried Failed API Calls](./practice/sql/retried-failed-api-calls) | SQL | Hard | 2026-07-12 |
