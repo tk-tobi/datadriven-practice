@@ -146,7 +146,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Letters in the Noise](./practice/python/letters-in-the-noise) | Python | Easy | 2026-08-19 |
 | [The Shortlist](./practice/python/the-shortlist) | Python | Medium | 2026-08-15 |
 | [The Indivisibles](./practice/python/the-indivisibles) | Python | Easy | 2026-08-15 |
-| [What's Left Standing](./practice/python/what-s-left-standing) | Python | Medium | 2026-08-15 |
+| [What's Left Standing](./practice/python/what-s-left-standing) | Python | Hard | 2026-08-15 |
 | [Top Identified Event Types](./practice/sql/top-identified-event-types) | SQL | Hard | 2026-08-14 |
 | [Top 2 Active Push Days](./practice/sql/top-2-active-push-days) | SQL | Easy | 2026-08-14 |
 | [Second Highest Value](./practice/sql/second-highest-value) | SQL | Easy | 2026-08-14 |

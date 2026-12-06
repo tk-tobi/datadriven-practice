@@ -2,7 +2,7 @@
 
 *They only meet head-on, and only mass decides who keeps going.*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/what_s_left_standing)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/what_s_left_standing)
 
 ## How it went
 
