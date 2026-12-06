@@ -168,7 +168,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Unmatched Categories](./practice/sql/unmatched-categories) | SQL | Easy | 2026-08-10 |
 | [The Switchboard](./practice/sql/the-switchboard) | SQL | Medium | 2026-08-10 |
 | [Rolling Revenue Average](./practice/sql/rolling-revenue-average) | SQL | Hard | 2026-08-10 |
-| [Tipping Points](./practice/sql/tipping-points) | SQL | Hard | 2026-08-10 |
+| [Tipping Points](./practice/sql/tipping-points) | SQL | Medium | 2026-08-10 |
 | [Running Tab](./practice/sql/running-tab) | SQL | Hard | 2026-08-10 |
 | [The Widest Net](./practice/sql/the-widest-net) | SQL | Medium | 2026-08-10 |
 | [The Gate Keeper](./practice/python/the-gate-keeper) | Python | Hard | 2026-08-09 |
