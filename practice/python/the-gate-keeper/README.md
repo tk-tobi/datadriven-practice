@@ -2,7 +2,7 @@
 
 *Not all openings have a closing.*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_gate_keeper)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/the_gate_keeper)
 
 ## How it went
 
