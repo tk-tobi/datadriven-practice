@@ -238,7 +238,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [The Path Not Taken](./practice/sql/the-path-not-taken) | SQL | Hard | 2026-07-19 |
 | [Spend and Rank](./practice/sql/spend-and-rank) | SQL | Hard | 2026-07-19 |
 | [Idle Team Members](./practice/sql/idle-team-members) | SQL | Easy | 2026-07-19 |
-| [Where The Rows Go](./practice/sql/where-the-rows-go) | SQL | Easy | 2026-07-19 |
+| [Where The Rows Go](./practice/sql/where-the-rows-go) | SQL | Hard | 2026-07-19 |
 | [Top Recent Sellers](./practice/sql/top-recent-sellers) | SQL | Medium | 2026-07-19 |
 | [Cheapest CDN Route](./practice/sql/cheapest-cdn-route) | SQL | Easy | 2026-07-19 |
 | [Response Buckets](./practice/sql/response-buckets) | SQL | Medium | 2026-07-19 |
