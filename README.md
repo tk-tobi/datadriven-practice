@@ -283,7 +283,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [The Dependency Resolver](./practice/python/the-dependency-resolver) | Python | Medium | 2026-06-26 |
 | [The Noise Floor](./practice/sql/the-noise-floor) | SQL | Medium | 2026-06-24 |
 | [Round and Round They Go](./practice/python/round-and-round-they-go) | Python | Medium | 2026-06-23 |
-| [Category Sales Summary](./practice/sql/category-sales-summary) | SQL | Easy | 2026-06-23 |
+| [Category Sales Summary](./practice/sql/category-sales-summary) | SQL | Medium | 2026-06-23 |
 | [Category Census](./practice/sql/category-census) | SQL | Easy | 2026-06-23 |
 | [The Mirror Index](./practice/python/the-mirror-index) | Python | Medium | 2026-06-22 |
 | [The Listeners](./practice/python/the-listeners) | Python | Hard | 2026-06-20 |
