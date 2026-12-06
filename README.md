@@ -267,7 +267,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Time Served](./practice/sql/time-served) | SQL | Hard | 2026-07-04 |
 | [Provider Cost Change H1](./practice/sql/provider-cost-change-h1) | SQL | Easy | 2026-07-04 |
 | [Activity Histogram](./practice/sql/activity-histogram) | SQL | Easy | 2026-07-04 |
-| [Where the Buck Stops](./practice/python/where-the-buck-stops) | Python | Hard | 2026-07-04 |
+| [Where the Buck Stops](./practice/python/where-the-buck-stops) | Python | Medium | 2026-07-04 |
 | [Power Users by Session Activity](./practice/sql/power-users-by-session-activity) | SQL | Medium | 2026-07-04 |
 | [The Dormant Accounts](./practice/sql/the-dormant-accounts) | SQL | Hard | 2026-07-03 |
 | [One Door Each](./practice/data_modeling/one-door-each) | Data Modeling | Medium | 2026-07-03 |

@@ -2,7 +2,7 @@
 
 *A pile of reporting lines, no order to them. Somewhere in the bag sits the one with no boss.*
 
-[Python · Hard · on DataDriven](https://datadriven.io/problems/where_the_buck_stops)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/where_the_buck_stops)
 
 ## How it went
 
