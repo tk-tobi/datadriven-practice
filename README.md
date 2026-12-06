@@ -178,7 +178,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [The List Merger](./practice/python/the-list-merger) | Python | Easy | 2026-08-07 |
 | [The Code Expander](./practice/python/the-code-expander) | Python | Easy | 2026-08-07 |
 | [Department Running Totals](./practice/sql/department-running-totals) | SQL | Medium | 2026-08-07 |
-| [Deploy Velocity Swings](./practice/sql/deploy-velocity-swings) | SQL | Medium | 2026-08-07 |
+| [Deploy Velocity Swings](./practice/sql/deploy-velocity-swings) | SQL | Hard | 2026-08-07 |
 | [Under the Same Name](./practice/sql/under-the-same-name) | SQL | Easy | 2026-08-07 |
 | [Metric Trend by Department](./practice/sql/metric-trend-by-department) | SQL | Easy | 2026-08-07 |
 | [Welcome Wagon](./practice/sql/welcome-wagon) | SQL | Easy | 2026-08-07 |
