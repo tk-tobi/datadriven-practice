@@ -292,7 +292,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [The Long Run](./practice/python/the-long-run) | Python | Easy | 2026-06-19 |
 | [Who Stayed](./practice/sql/who-stayed) | SQL | Hard | 2026-06-18 |
 | [The Freshest Record](./practice/sql/the-freshest-record) | SQL | Medium | 2026-06-18 |
-| [The Blind Spot](./practice/sql/the-blind-spot) | SQL | Medium | 2026-06-17 |
+| [The Blind Spot](./practice/sql/the-blind-spot) | SQL | Hard | 2026-06-17 |
 | [The Row Count Surprise](./practice/sql/the-row-count-surprise) | SQL | Easy | 2026-06-15 |
 | [Daily Error Count Change](./practice/sql/daily-error-count-change) | SQL | Medium | 2026-06-15 |
 | [Cloud Cost Trend Analysis](./practice/sql/cloud-cost-trend-analysis) | SQL | Medium | 2026-06-15 |

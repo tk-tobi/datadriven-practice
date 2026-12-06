@@ -2,7 +2,7 @@
 
 *Pages they haven't discovered yet.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_blind_spot)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_blind_spot)
 
 ## How it went
 
