@@ -214,7 +214,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Campaign Bookend Engagement](./practice/sql/campaign-bookend-engagement) | SQL | Hard | 2026-07-27 |
 | [Tiers of Want](./practice/sql/tiers-of-want) | SQL | Hard | 2026-07-25 |
 | [Top Average By Region](./practice/sql/top-average-by-region) | SQL | Easy | 2026-07-23 |
-| [Even the Silent Ones](./practice/sql/even-the-silent-ones) | SQL | Medium | 2026-07-23 |
+| [Even the Silent Ones](./practice/sql/even-the-silent-ones) | SQL | Hard | 2026-07-23 |
 | [The Roster](./practice/sql/the-roster) | SQL | Easy | 2026-07-23 |
 | [Market Share](./practice/sql/market-share) | SQL | Hard | 2026-07-23 |
 | [The Standings](./practice/sql/the-standings) | SQL | Medium | 2026-07-23 |
