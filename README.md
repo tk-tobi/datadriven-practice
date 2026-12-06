@@ -309,7 +309,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Busy Authors](./practice/sql/busy-authors) | SQL | Medium | 2026-06-12 |
 | [Budget-Friendly Products](./practice/sql/budget-friendly-products) | SQL | Easy | 2026-06-12 |
 | [Big Spenders](./practice/sql/big-spenders) | SQL | Easy | 2026-06-12 |
-| [Where Quality Breaks](./practice/sql/where-quality-breaks) | SQL | Easy | 2026-06-12 |
+| [Where Quality Breaks](./practice/sql/where-quality-breaks) | SQL | Medium | 2026-06-12 |
 | [Ghosts in the Campaign](./practice/sql/ghosts-in-the-campaign) | SQL | Hard | 2026-06-10 |
 | [Roll Call](./practice/sql/roll-call) | SQL | Easy | 2026-06-10 |
 | [No Gaps](./practice/sql/no-gaps) | SQL | Easy | 2026-06-10 |
