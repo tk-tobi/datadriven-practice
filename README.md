@@ -148,7 +148,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [The Indivisibles](./practice/python/the-indivisibles) | Python | Easy | 2026-08-15 |
 | [What's Left Standing](./practice/python/what-s-left-standing) | Python | Medium | 2026-08-15 |
 | [Top Identified Event Types](./practice/sql/top-identified-event-types) | SQL | Medium | 2026-08-14 |
-| [Top 2 Active Push Days](./practice/sql/top-2-active-push-days) | SQL | Medium | 2026-08-14 |
+| [Top 2 Active Push Days](./practice/sql/top-2-active-push-days) | SQL | Easy | 2026-08-14 |
 | [Second Highest Value](./practice/sql/second-highest-value) | SQL | Easy | 2026-08-14 |
 | [Who Came First](./practice/python/who-came-first) | Python | Easy | 2026-08-14 |
 | [The First Encounter](./practice/python/the-first-encounter) | Python | Easy | 2026-08-14 |
