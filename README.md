@@ -345,7 +345,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Peak Concurrent Batch Jobs](./practice/sql/peak-concurrent-batch-jobs) | SQL | Medium | 2026-05-25 |
 | [The Calendar Sort](./practice/python/the-calendar-sort) | Python | Easy | 2026-05-25 |
 | [Second Fiddle](./practice/sql/second-fiddle) | SQL | Hard | 2026-05-19 |
-| [30-Day Page View Counts](./practice/sql/30-day-page-view-counts) | SQL | Easy | 2026-05-19 |
+| [30-Day Page View Counts](./practice/sql/30-day-page-view-counts) | SQL | Medium | 2026-05-19 |
 
 <!-- datadriven:index:end -->
 
