@@ -91,7 +91,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Find Deploy Authors](./practice/spark/find-deploy-authors) | Spark | Easy | 2026-11-09 |
 | [Daily and Weekly Active Users](./practice/sql/daily-and-weekly-active-users) | SQL | Easy | 2026-11-09 |
 | [Session Logins Dec 13 to 19](./practice/sql/session-logins-dec-13-to-19) | SQL | Easy | 2026-11-09 |
-| [Every Door They Opened](./practice/sql/every-door-they-opened) | SQL | Easy | 2026-11-08 |
+| [Every Door They Opened](./practice/sql/every-door-they-opened) | SQL | Hard | 2026-11-08 |
 | [Break Through](./practice/sql/break-through) | SQL | Hard | 2026-11-08 |
 | [Rapid Retry Detection](./practice/sql/rapid-retry-detection) | SQL | Hard | 2026-10-14 |
 | [Across the Aisles](./practice/sql/across-the-aisles) | SQL | Hard | 2026-10-11 |
