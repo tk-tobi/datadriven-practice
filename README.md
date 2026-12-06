@@ -49,7 +49,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Where They Part](./practice/python/where-they-part) | Python | Hard | 2026-11-11 |
 | [Corner to Corner](./practice/python/corner-to-corner) | Python | Medium | 2026-11-11 |
 | [Record Filter](./practice/python/record-filter) | Python | Easy | 2026-11-11 |
-| [Carrying Forward](./practice/python/carrying-forward) | Python | Medium | 2026-11-11 |
+| [Carrying Forward](./practice/python/carrying-forward) | Python | Easy | 2026-11-11 |
 | [Unique Values](./practice/python/unique-values) | Python | Easy | 2026-11-11 |
 | [The Ad Ledger](./practice/spark/the-ad-ledger) | Spark | Easy | 2026-11-10 |
 | [The Tiebreaker](./practice/spark/the-tiebreaker) | Spark | Easy | 2026-11-10 |
