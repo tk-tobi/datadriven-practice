@@ -243,7 +243,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Cheapest CDN Route](./practice/sql/cheapest-cdn-route) | SQL | Easy | 2026-07-19 |
 | [Response Buckets](./practice/sql/response-buckets) | SQL | Medium | 2026-07-19 |
 | [Deploy Velocity](./practice/sql/deploy-velocity) | SQL | Hard | 2026-07-19 |
-| [The Company You Keep](./practice/sql/the-company-you-keep) | SQL | Medium | 2026-07-19 |
+| [The Company You Keep](./practice/sql/the-company-you-keep) | SQL | Hard | 2026-07-19 |
 | [Love and Loathing](./practice/sql/love-and-loathing) | SQL | Medium | 2026-07-19 |
 | [Chain of Command](./practice/sql/chain-of-command) | SQL | Hard | 2026-07-18 |
 | [Extreme Category Totals](./practice/sql/extreme-category-totals) | SQL | Hard | 2026-07-18 |

@@ -2,7 +2,7 @@
 
 *Only experiments with a crowd count. Find the Friday sessions they drove.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_company_you_keep)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_company_you_keep)
 
 ## How it went
 
