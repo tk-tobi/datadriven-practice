@@ -163,7 +163,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [The Longest Take](./practice/sql/the-longest-take) | SQL | Easy | 2026-08-11 |
 | [Top Repos by Successful Builds](./practice/sql/top-repos-by-successful-builds) | SQL | Medium | 2026-08-11 |
 | [Top Performing Models](./practice/sql/top-performing-models) | SQL | Easy | 2026-08-11 |
-| [Top 2 Busiest API Slots](./practice/sql/top-2-busiest-api-slots) | SQL | Medium | 2026-08-11 |
+| [Top 2 Busiest API Slots](./practice/sql/top-2-busiest-api-slots) | SQL | Hard | 2026-08-11 |
 | [Servers Returning to Origin](./practice/sql/servers-returning-to-origin) | SQL | Medium | 2026-08-11 |
 | [Unmatched Categories](./practice/sql/unmatched-categories) | SQL | Medium | 2026-08-10 |
 | [The Switchboard](./practice/sql/the-switchboard) | SQL | Hard | 2026-08-10 |
