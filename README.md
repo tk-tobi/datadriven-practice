@@ -186,7 +186,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [The Vote Tally](./practice/sql/the-vote-tally) | SQL | Hard | 2026-08-07 |
 | [Average API Latency by Year](./practice/sql/average-api-latency-by-year) | SQL | Medium | 2026-08-07 |
 | [Ad Revenue 2026](./practice/sql/ad-revenue-year) | SQL | Easy | 2026-08-07 |
-| [Going Once](./practice/sql/going-once) | SQL | Medium | 2026-08-07 |
+| [Going Once](./practice/sql/going-once) | SQL | Hard | 2026-08-07 |
 | [Off Target](./practice/sql/off-target) | SQL | Hard | 2026-08-07 |
 | [The Long Tail](./practice/sql/the-long-tail) | SQL | Medium | 2026-08-07 |
 | [The Quiet Middle](./practice/sql/the-quiet-middle) | SQL | Medium | 2026-08-07 |
