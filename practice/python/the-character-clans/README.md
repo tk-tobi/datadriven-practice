@@ -2,7 +2,7 @@
 
 *Words sharing the same letters belong to the same clan.*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_character_clans)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/the_character_clans)
 
 ## How it went
 
