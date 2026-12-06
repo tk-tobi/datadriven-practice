@@ -2,7 +2,7 @@
 
 *Every device type has a moment when the room is fullest. Find it.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_crowded_hour)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_crowded_hour)
 
 ## How it went
 
