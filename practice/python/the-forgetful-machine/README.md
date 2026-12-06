@@ -2,7 +2,7 @@
 
 *It remembers everything, until it does not.*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_forgetful_machine)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/the_forgetful_machine)
 
 ## How it went
 

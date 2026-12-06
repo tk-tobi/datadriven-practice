@@ -133,7 +133,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Three That Hold](./practice/python/three-that-hold) | Python | Medium | 2026-08-19 |
 | [The Lone Character](./practice/python/the-lone-character) | Python | Easy | 2026-08-19 |
 | [The Version Parade](./practice/python/the-version-parade) | Python | Easy | 2026-08-19 |
-| [The Forgetful Machine](./practice/python/the-forgetful-machine) | Python | Medium | 2026-08-19 |
+| [The Forgetful Machine](./practice/python/the-forgetful-machine) | Python | Hard | 2026-08-19 |
 | [The Deep Config](./practice/python/the-deep-config) | Python | Medium | 2026-08-19 |
 | [Validate Email](./practice/python/validate-email) | Python | Medium | 2026-08-19 |
 | [Precision and Recall](./practice/python/precision-and-recall) | Python | Easy | 2026-08-19 |
