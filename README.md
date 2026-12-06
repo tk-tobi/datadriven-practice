@@ -72,7 +72,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [High-Value Electronics](./practice/spark/high-value-electronics) | Spark | Easy | 2026-11-10 |
 | [Low Uptime Services](./practice/spark/low-uptime-services) | Spark | Easy | 2026-11-10 |
 | [Slow Failures](./practice/spark/slow-failures) | Spark | Easy | 2026-11-10 |
-| [Top Performing Models](./practice/spark/top-performing-models) | Spark | Easy | 2026-11-10 |
+| [Top Performing Models](./practice/spark/top-performing-models) | Spark | Medium | 2026-11-10 |
 | [Roll Call](./practice/spark/roll-call) | Spark | Easy | 2026-11-10 |
 | [Welcome Wagon](./practice/spark/welcome-wagon) | Spark | Easy | 2026-11-10 |
 | [Ship It or Skip It](./practice/spark/ship-it-or-skip-it) | Spark | Easy | 2026-11-10 |
