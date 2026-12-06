@@ -139,7 +139,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Precision and Recall](./practice/python/precision-and-recall) | Python | Medium | 2026-08-19 |
 | [The Rotated Array](./practice/python/the-rotated-array) | Python | Medium | 2026-08-19 |
 | [The Never-Ending Sequence](./practice/python/the-never-ending-sequence) | Python | Easy | 2026-08-19 |
-| [The Runner-Up](./practice/python/the-runner-up) | Python | Easy | 2026-08-19 |
+| [The Runner-Up](./practice/python/the-runner-up) | Python | Medium | 2026-08-19 |
 | [The Shifting Standard](./practice/python/the-shifting-standard) | Python | Medium | 2026-08-19 |
 | [The Infection Spread](./practice/python/the-infection-spread) | Python | Hard | 2026-08-19 |
 | [Into One Stream](./practice/python/into-one-stream) | Python | Easy | 2026-08-19 |
