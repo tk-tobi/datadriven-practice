@@ -2,7 +2,7 @@
 
 *Everything depends on everything.*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_dependency_resolver)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/the_dependency_resolver)
 
 ## How it went
 

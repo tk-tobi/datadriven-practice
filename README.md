@@ -280,7 +280,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [No Vacancy](./practice/python/no-vacancy) | Python | Hard | 2026-06-27 |
 | [Back to Back](./practice/python/back-to-back) | Python | Medium | 2026-06-27 |
 | [The Throttle Wall](./practice/python/the-throttle-wall) | Python | Hard | 2026-06-27 |
-| [The Dependency Resolver](./practice/python/the-dependency-resolver) | Python | Medium | 2026-06-26 |
+| [The Dependency Resolver](./practice/python/the-dependency-resolver) | Python | Hard | 2026-06-26 |
 | [The Noise Floor](./practice/sql/the-noise-floor) | SQL | Hard | 2026-06-24 |
 | [Round and Round They Go](./practice/python/round-and-round-they-go) | Python | Medium | 2026-06-23 |
 | [Category Sales Summary](./practice/sql/category-sales-summary) | SQL | Medium | 2026-06-23 |
