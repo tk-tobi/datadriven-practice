@@ -13,10 +13,20 @@
       "id": "s_1794369330587_1",
       "name": "Partioned Read and Transformation",
       "type": "transform",
-      "retry": {
-        "count": 3
-      },
-      "idempotency": "upsert",
+      "tags": [
+        {
+          "tag": "Load strategy",
+          "values": [
+            "merge (upsert)"
+          ]
+        },
+        {
+          "tag": "Error handling",
+          "values": [
+            "retry 3x with backoff"
+          ]
+        }
+      ],
       "position": {
         "x": 99,
         "y": 98
@@ -26,7 +36,14 @@
       "id": "s_1794369390504_3",
       "name": "quality_gate",
       "type": "quality_gate",
-      "on_error": "dlq",
+      "tags": [
+        {
+          "tag": "Error handling",
+          "values": [
+            "send to dead-letter queue"
+          ]
+        }
+      ],
       "position": {
         "x": 104,
         "y": 97
