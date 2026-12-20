@@ -10,6 +10,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 
 | Week | Score | Rank | |
 |---|---:|---|---|
+| [Week 14: The Tap](./weekly/week-14-the-tap) | 0.9239 | #1 of 9 | [brief](https://datadriven.io/community/week-14) |
 | [Week 13: The Timecard](./weekly/week-13-the-timecard) | 0.8812 | #1 of 4 | [brief](https://datadriven.io/community/week-13) |
 | [Week 12: The Shot](./weekly/week-12-the-shot) | 0.8905 | #1 of 3 | [brief](https://datadriven.io/community/week-12) |
 | [Week 11: The Switchboard](./weekly/week-11-the-switchboard) | 0.9160 | #2 of 8 | [brief](https://datadriven.io/community/week-11) |
