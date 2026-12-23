@@ -327,7 +327,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Alert Count by Severity Tier](./practice/sql/alert-count-by-severity-tier) | SQL | Easy | 2026-06-09 |
 | [Annual Cloud Spend Summary](./practice/sql/annual-cloud-spend-summary) | SQL | Easy | 2026-06-09 |
 | [All Infra Regions](./practice/sql/all-infra-regions) | SQL | Easy | 2026-06-09 |
-| [Active Users With April Transactions](./practice/sql/active-users-with-april-transactions) | SQL | Medium | 2026-06-09 |
+| [In Good Standing](./practice/sql/in-good-standing) | SQL | Medium | 2026-06-09 |
 | [Open for Business](./practice/data_modeling/open-for-business) | Data Modeling | Medium | 2026-06-08 |
 | [The Runaway Leader](./practice/python/the-runaway-leader) | Python | Easy | 2026-06-08 |
 | [The Fallback Layer](./practice/python/the-fallback-layer) | Python | Medium | 2026-06-08 |
