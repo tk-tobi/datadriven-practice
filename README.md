@@ -287,7 +287,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [After You](./practice/python/after-you) | Python | Hard | 2026-06-26 |
 | [The Noise Floor](./practice/sql/the-noise-floor) | SQL | Hard | 2026-06-24 |
 | [Round and Round They Go](./practice/python/round-and-round-they-go) | Python | Medium | 2026-06-23 |
-| [Category Sales Summary](./practice/sql/category-sales-summary) | SQL | Medium | 2026-06-23 |
+| [While Supplies Last](./practice/sql/while-supplies-last) | SQL | Medium | 2026-06-23 |
 | [Category Census](./practice/sql/category-census) | SQL | Easy | 2026-06-23 |
 | [The Other Way Around](./practice/python/the-other-way-around) | Python | Medium | 2026-06-22 |
 | [The Listeners](./practice/python/the-listeners) | Python | Hard | 2026-06-20 |
