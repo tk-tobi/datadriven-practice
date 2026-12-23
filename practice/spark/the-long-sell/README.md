@@ -1,8 +1,8 @@
-# Monthly Running Total
+# The Long Sell
 
-*Cumulative sales per product across months.*
+*January still counts in December*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/monthly_running_total)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/the_long_sell)
 
 ## How it went
 

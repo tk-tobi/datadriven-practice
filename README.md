@@ -45,7 +45,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [The Steady Few](./practice/sql/the-steady-few) | SQL | Medium | 2026-11-11 |
 | [The First Door](./practice/spark/the-first-door) | Spark | Medium | 2026-11-11 |
 | [The First Door](./practice/sql/the-first-door) | SQL | Medium | 2026-11-11 |
-| [Monthly Running Total](./practice/spark/monthly-running-total) | Spark | Medium | 2026-11-11 |
+| [The Long Sell](./practice/spark/the-long-sell) | Spark | Medium | 2026-11-11 |
 | [The Opening Crowd](./practice/spark/the-opening-crowd) | Spark | Hard | 2026-11-11 |
 | [Session Page View Distance](./practice/sql/session-page-view-distance) | SQL | Hard | 2026-11-11 |
 | [All at Once](./practice/pipeline_architecture/all-at-once) | Pipeline Architecture | Easy | 2026-11-11 |
