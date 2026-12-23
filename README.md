@@ -343,7 +343,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Annual Pipeline Failures](./practice/sql/annual-pipeline-failures) | SQL | Medium | 2026-05-28 |
 | [Alert Hotspots by Service and Severity](./practice/sql/alert-hotspots-by-service-and-severity) | SQL | Easy | 2026-05-28 |
 | [Act Your Age](./practice/sql/act-your-age) | SQL | Easy | 2026-05-28 |
-| [Above Category Average](./practice/sql/above-category-average) | SQL | Medium | 2026-05-28 |
+| [The Shop Window](./practice/sql/the-shop-window) | SQL | Medium | 2026-05-28 |
 | [The Character Clans](./practice/python/the-character-clans) | Python | Easy | 2026-05-26 |
 | [Getting Even](./practice/python/getting-even) | Python | Easy | 2026-05-26 |
 | [Peak Concurrent Batch Jobs](./practice/sql/peak-concurrent-batch-jobs) | SQL | Medium | 2026-05-25 |
