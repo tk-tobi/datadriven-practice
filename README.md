@@ -283,7 +283,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [First Light](./practice/sql/first-light) | SQL | Hard | 2026-06-28 |
 | [No Vacancy](./practice/python/no-vacancy) | Python | Medium | 2026-06-27 |
 | [Back to Back](./practice/python/back-to-back) | Python | Medium | 2026-06-27 |
-| [The Throttle Wall](./practice/python/the-throttle-wall) | Python | Hard | 2026-06-27 |
+| [Wearing Out the Welcome](./practice/python/wearing-out-the-welcome) | Python | Hard | 2026-06-27 |
 | [After You](./practice/python/after-you) | Python | Hard | 2026-06-26 |
 | [The Noise Floor](./practice/sql/the-noise-floor) | SQL | Hard | 2026-06-24 |
 | [Round and Round They Go](./practice/python/round-and-round-they-go) | Python | Medium | 2026-06-23 |

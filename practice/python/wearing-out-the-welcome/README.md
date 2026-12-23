@@ -1,8 +1,8 @@
-# The Throttle Wall
+# Wearing Out the Welcome
 
-*Stop the abusers. Let the rest through.*
+*The door forgives you in milliseconds*
 
-[Python · Hard · on DataDriven](https://datadriven.io/problems/the_throttle_wall)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/wearing_out_the_welcome)
 
 ## How it went
 
