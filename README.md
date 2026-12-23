@@ -262,7 +262,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Beyond the Signup](./practice/sql/beyond-the-signup) | SQL | Hard | 2026-07-15 |
 | [Never Came Cheap](./practice/sql/never-came-cheap) | SQL | Hard | 2026-07-15 |
 | [Can't Stay Away](./practice/sql/can-t-stay-away) | SQL | Medium | 2026-07-15 |
-| [Retried Failed API Calls](./practice/sql/retried-failed-api-calls) | SQL | Hard | 2026-07-12 |
+| [Give It a Minute](./practice/sql/give-it-a-minute) | SQL | Hard | 2026-07-12 |
 | [Friends in Low Standing](./practice/sql/friends-in-low-standing) | SQL | Medium | 2026-07-04 |
 | [Double Vision](./practice/sql/double-vision) | SQL | Medium | 2026-07-04 |
 | [Saying Too Much](./practice/sql/saying-too-much) | SQL | Hard | 2026-07-04 |
