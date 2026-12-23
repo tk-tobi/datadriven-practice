@@ -276,7 +276,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Long Time No See](./practice/sql/long-time-no-see) | SQL | Hard | 2026-07-03 |
 | [One Door Each](./practice/data_modeling/one-door-each) | Data Modeling | Medium | 2026-07-03 |
 | [Above the Fold](./practice/sql/above-the-fold) | SQL | Medium | 2026-07-03 |
-| [Build Success Rate by Trigger](./practice/sql/build-success-rate-by-trigger) | SQL | Easy | 2026-07-03 |
+| [What Started the Build](./practice/sql/what-started-the-build) | SQL | Easy | 2026-07-03 |
 | [Repeat Offenders](./practice/sql/repeat-offenders) | SQL | Hard | 2026-07-03 |
 | [The Seventh Day](./practice/sql/the-seventh-day) | SQL | Hard | 2026-07-03 |
 | [The Balance Always Reconciles](./practice/data_modeling/the-balance-always-reconciles) | Data Modeling | Medium | 2026-06-29 |
