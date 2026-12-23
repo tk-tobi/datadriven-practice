@@ -211,7 +211,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [The Final Sale](./practice/sql/the-final-sale) | SQL | Hard | 2026-07-30 |
 | [Last One In](./practice/sql/last-one-in) | SQL | Medium | 2026-07-30 |
 | [Kings for a Day](./practice/sql/kings-for-a-day) | SQL | Hard | 2026-07-30 |
-| [Nth Highest Salary Per Department](./practice/sql/nth-highest-salary-per-department) | SQL | Medium | 2026-07-30 |
+| [Just Below the Top](./practice/sql/just-below-the-top) | SQL | Medium | 2026-07-30 |
 | [The Second Time Around](./practice/sql/the-second-time-around) | SQL | Medium | 2026-07-30 |
 | [Nothing in Between](./practice/sql/nothing-in-between) | SQL | Hard | 2026-07-30 |
 | [Cost Efficiency Variance](./practice/sql/cost-efficiency-variance) | SQL | Hard | 2026-07-28 |
