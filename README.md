@@ -156,7 +156,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Second Highest Value](./practice/sql/second-highest-value) | SQL | Easy | 2026-08-14 |
 | [Who Came First](./practice/python/who-came-first) | Python | Easy | 2026-08-14 |
 | [The First Encounter](./practice/python/the-first-encounter) | Python | Easy | 2026-08-14 |
-| [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-08-14 |
+| [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-08-14 |
 | [By What They Answer To](./practice/python/by-what-they-answer-to) | Python | Easy | 2026-08-13 |
 | [Who's Holding Up Traffic](./practice/sql/who-s-holding-up-traffic) | SQL | Hard | 2026-08-13 |
 | [Shelf Worth](./practice/sql/shelf-worth) | SQL | Easy | 2026-08-13 |
