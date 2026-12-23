@@ -326,7 +326,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Average Sessions Per User](./practice/sql/average-sessions-per-user) | SQL | Easy | 2026-06-09 |
 | [Nobody's Pager](./practice/sql/nobody-s-pager) | SQL | Easy | 2026-06-09 |
 | [Years in the Cloud](./practice/sql/years-in-the-cloud) | SQL | Easy | 2026-06-09 |
-| [All Infra Regions](./practice/sql/all-infra-regions) | SQL | Easy | 2026-06-09 |
+| [Rehearsal for Disaster](./practice/sql/rehearsal-for-disaster) | SQL | Easy | 2026-06-09 |
 | [In Good Standing](./practice/sql/in-good-standing) | SQL | Medium | 2026-06-09 |
 | [Open for Business](./practice/data_modeling/open-for-business) | Data Modeling | Medium | 2026-06-08 |
 | [The Runaway Leader](./practice/python/the-runaway-leader) | Python | Easy | 2026-06-08 |
