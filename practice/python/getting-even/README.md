@@ -1,8 +1,8 @@
-# The Odd Extractor
+# Getting Even
 
-*Not all numbers from a string are welcome here.*
+*This time the odd ones stay*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_odd_extractor)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/getting_even)
 
 ## How it went
 

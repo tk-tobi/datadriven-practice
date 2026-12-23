@@ -345,7 +345,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Act Your Age](./practice/sql/act-your-age) | SQL | Easy | 2026-05-28 |
 | [Above Category Average](./practice/sql/above-category-average) | SQL | Medium | 2026-05-28 |
 | [The Character Clans](./practice/python/the-character-clans) | Python | Easy | 2026-05-26 |
-| [The Odd Extractor](./practice/python/the-odd-extractor) | Python | Easy | 2026-05-26 |
+| [Getting Even](./practice/python/getting-even) | Python | Easy | 2026-05-26 |
 | [Peak Concurrent Batch Jobs](./practice/sql/peak-concurrent-batch-jobs) | SQL | Medium | 2026-05-25 |
 | [The Calendar Sort](./practice/python/the-calendar-sort) | Python | Easy | 2026-05-25 |
 | [Second Fiddle](./practice/sql/second-fiddle) | SQL | Medium | 2026-05-19 |
