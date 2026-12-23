@@ -295,7 +295,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [The Forward Fill](./practice/python/the-forward-fill) | Python | Easy | 2026-06-20 |
 | [The Long Run](./practice/python/the-long-run) | Python | Medium | 2026-06-19 |
 | [Who Stayed](./practice/sql/who-stayed) | SQL | Hard | 2026-06-18 |
-| [The Freshest Record](./practice/sql/the-freshest-record) | SQL | Medium | 2026-06-18 |
+| [Heard You the First Time](./practice/sql/heard-you-the-first-time) | SQL | Medium | 2026-06-18 |
 | [The Blind Spot](./practice/sql/the-blind-spot) | SQL | Hard | 2026-06-17 |
 | [The Unmatched](./practice/sql/the-unmatched) | SQL | Easy | 2026-06-15 |
 | [Fresh Trouble](./practice/sql/fresh-trouble) | SQL | Medium | 2026-06-15 |
