@@ -269,7 +269,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Against the Clock](./practice/sql/against-the-clock) | SQL | Hard | 2026-07-04 |
 | [The Unbroken Line](./practice/python/the-unbroken-line) | Python | Hard | 2026-07-04 |
 | [Time Served](./practice/sql/time-served) | SQL | Medium | 2026-07-04 |
-| [Provider Cost Change H1](./practice/sql/provider-cost-change-h1) | SQL | Medium | 2026-07-04 |
+| [A Cloud for All Seasons](./practice/sql/a-cloud-for-all-seasons) | SQL | Medium | 2026-07-04 |
 | [Activity Histogram](./practice/sql/activity-histogram) | SQL | Easy | 2026-07-04 |
 | [Where the Buck Stops](./practice/python/where-the-buck-stops) | Python | Medium | 2026-07-04 |
 | [Down the Rabbit Hole](./practice/sql/down-the-rabbit-hole) | SQL | Medium | 2026-07-04 |
