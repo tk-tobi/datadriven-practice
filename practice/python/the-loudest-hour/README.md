@@ -1,8 +1,8 @@
-# The Event Bucketer
+# The Loudest Hour
 
-*Logs slotted into buckets.*
+*9 AM was quiet until today*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_event_bucketer)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/the_loudest_hour)
 
 ## How it went
 

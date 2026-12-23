@@ -291,7 +291,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Category Census](./practice/sql/category-census) | SQL | Easy | 2026-06-23 |
 | [The Mirror Index](./practice/python/the-mirror-index) | Python | Medium | 2026-06-22 |
 | [The Listeners](./practice/python/the-listeners) | Python | Hard | 2026-06-20 |
-| [The Event Bucketer](./practice/python/the-event-bucketer) | Python | Easy | 2026-06-20 |
+| [The Loudest Hour](./practice/python/the-loudest-hour) | Python | Easy | 2026-06-20 |
 | [Until Further Notice](./practice/python/until-further-notice) | Python | Easy | 2026-06-20 |
 | [The Long Run](./practice/python/the-long-run) | Python | Medium | 2026-06-19 |
 | [Who Stayed](./practice/sql/who-stayed) | SQL | Hard | 2026-06-18 |
