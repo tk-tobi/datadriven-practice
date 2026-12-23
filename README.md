@@ -341,7 +341,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [The Ones That Count](./practice/python/the-ones-that-count) | Python | Easy | 2026-05-28 |
 | [Auth Endpoint Callers](./practice/sql/auth-endpoint-callers) | SQL | Easy | 2026-05-28 |
 | [Annual Pipeline Failures](./practice/sql/annual-pipeline-failures) | SQL | Medium | 2026-05-28 |
-| [Alert Hotspots by Service and Severity](./practice/sql/alert-hotspots-by-service-and-severity) | SQL | Easy | 2026-05-28 |
+| [The Loudest Service](./practice/sql/the-loudest-service) | SQL | Easy | 2026-05-28 |
 | [Act Your Age](./practice/sql/act-your-age) | SQL | Easy | 2026-05-28 |
 | [The Shop Window](./practice/sql/the-shop-window) | SQL | Medium | 2026-05-28 |
 | [The Character Clans](./practice/python/the-character-clans) | Python | Easy | 2026-05-26 |
