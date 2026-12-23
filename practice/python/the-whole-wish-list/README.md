@@ -1,8 +1,8 @@
-# Record Filter
+# The Whole Wish List
 
-*Some records belong. Others do not.*
+*Almost perfect goes home alone*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/record_filter)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/the_whole_wish_list)
 
 ## How it went
 
