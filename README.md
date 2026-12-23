@@ -184,7 +184,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Carried Forward](./practice/sql/carried-forward) | SQL | Hard | 2026-08-07 |
 | [Deploy Velocity Swings](./practice/sql/deploy-velocity-swings) | SQL | Hard | 2026-08-07 |
 | [Under the Same Name](./practice/sql/under-the-same-name) | SQL | Easy | 2026-08-07 |
-| [Metric Trend by Department](./practice/sql/metric-trend-by-department) | SQL | Easy | 2026-08-07 |
+| [The Annual Review](./practice/sql/the-annual-review) | SQL | Easy | 2026-08-07 |
 | [Welcome Wagon](./practice/sql/welcome-wagon) | SQL | Easy | 2026-08-07 |
 | [Average Build Duration by Repo](./practice/sql/average-build-duration-by-repo) | SQL | Easy | 2026-08-07 |
 | [The Vote Tally](./practice/sql/the-vote-tally) | SQL | Easy | 2026-08-07 |
