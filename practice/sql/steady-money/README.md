@@ -1,8 +1,8 @@
-# Rolling Revenue Average
+# Steady Money
 
-*Smooth out the revenue bumps. The trend matters more.*
+*A great sales month proves nothing*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/rolling_revenue_average)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/steady_money)
 
 ## How it went
 
