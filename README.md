@@ -258,7 +258,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-07-17 |
 | [First Arrivals](./practice/sql/first-arrivals) | SQL | Medium | 2026-07-16 |
 | [Cache Efficiency](./practice/sql/cache-efficiency) | SQL | Hard | 2026-07-16 |
-| [The Cloud Bill](./practice/sql/the-cloud-bill) | SQL | Hard | 2026-07-15 |
+| [Cloud Cover Charge](./practice/sql/cloud-cover-charge) | SQL | Hard | 2026-07-15 |
 | [Beyond the Signup](./practice/sql/beyond-the-signup) | SQL | Hard | 2026-07-15 |
 | [Never Came Cheap](./practice/sql/never-came-cheap) | SQL | Hard | 2026-07-15 |
 | [Can't Stay Away](./practice/sql/can-t-stay-away) | SQL | Medium | 2026-07-15 |
