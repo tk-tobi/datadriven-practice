@@ -129,7 +129,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Memory-Heavy Pods](./practice/sql/memory-heavy-pods) | SQL | Easy | 2026-08-25 |
 | [Schema Checker](./practice/python/schema-checker) | Python | Easy | 2026-08-25 |
 | [Transaction Source Features](./practice/sql/transaction-source-features) | SQL | Medium | 2026-08-25 |
-| [Distinct Product Categories](./practice/sql/distinct-product-categories) | SQL | Easy | 2026-08-25 |
+| [Making the Menu](./practice/sql/making-the-menu) | SQL | Easy | 2026-08-25 |
 | [Pilot Season](./practice/sql/pilot-season) | SQL | Easy | 2026-08-25 |
 | [Service Roll Call](./practice/sql/service-roll-call) | SQL | Easy | 2026-08-25 |
 | [Window Shopping](./practice/sql/window-shopping) | SQL | Hard | 2026-08-23 |
