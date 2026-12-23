@@ -299,7 +299,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [The Blind Spot](./practice/sql/the-blind-spot) | SQL | Hard | 2026-06-17 |
 | [The Row Count Surprise](./practice/sql/the-row-count-surprise) | SQL | Easy | 2026-06-15 |
 | [Daily Error Count Change](./practice/sql/daily-error-count-change) | SQL | Medium | 2026-06-15 |
-| [Cloud Cost Trend Analysis](./practice/sql/cloud-cost-trend-analysis) | SQL | Medium | 2026-06-15 |
+| [Shifting Clouds](./practice/sql/shifting-clouds) | SQL | Medium | 2026-06-15 |
 | [Bargains and Budget-Busters](./practice/sql/bargains-and-budget-busters) | SQL | Hard | 2026-06-15 |
 | [Slow to Answer](./practice/sql/slow-to-answer) | SQL | Medium | 2026-06-15 |
 | [A Good Run](./practice/python/a-good-run) | Python | Medium | 2026-06-14 |
