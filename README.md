@@ -311,7 +311,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Campaigns With Most Clicks](./practice/sql/campaigns-with-most-clicks) | SQL | Easy | 2026-06-12 |
 | [Builds per Author per Branch](./practice/sql/builds-per-author-per-branch) | SQL | Easy | 2026-06-12 |
 | [The Honor Roll](./practice/sql/the-honor-roll) | SQL | Hard | 2026-06-12 |
-| [Budget-Friendly Products](./practice/sql/budget-friendly-products) | SQL | Easy | 2026-06-12 |
+| [The Middle Shelf](./practice/sql/the-middle-shelf) | SQL | Easy | 2026-06-12 |
 | [The Inner Circle](./practice/sql/the-inner-circle) | SQL | Easy | 2026-06-12 |
 | [Where Quality Breaks](./practice/sql/where-quality-breaks) | SQL | Medium | 2026-06-12 |
 | [Ghosts in the Campaign](./practice/sql/ghosts-in-the-campaign) | SQL | Hard | 2026-06-10 |
