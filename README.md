@@ -92,7 +92,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Top Metric Values](./practice/sql/top-metric-values) | SQL | Easy | 2026-11-10 |
 | [Changing the Locks](./practice/sql/changing-the-locks) | SQL | Easy | 2026-11-10 |
 | [Regional Status](./practice/sql/regional-status) | SQL | Hard | 2026-11-10 |
-| [Find Deploy Authors](./practice/spark/find-deploy-authors) | Spark | Easy | 2026-11-09 |
+| [Also Known As](./practice/spark/also-known-as) | Spark | Easy | 2026-11-09 |
 | [Here Today](./practice/sql/here-today) | SQL | Medium | 2026-11-09 |
 | [The Flagged Months](./practice/sql/the-flagged-months) | SQL | Easy | 2026-11-09 |
 | [Every Door They Opened](./practice/sql/every-door-they-opened) | SQL | Hard | 2026-11-08 |
