@@ -163,7 +163,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Back From the Brink](./practice/sql/back-from-the-brink) | SQL | Medium | 2026-08-12 |
 | [Daily Session and User Counts](./practice/sql/daily-session-and-user-counts) | SQL | Easy | 2026-08-11 |
 | [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-08-11 |
-| [Tokens With Non-Read Scope Prefix](./practice/sql/tokens-with-non-read-scope-prefix) | SQL | Easy | 2026-08-11 |
+| [Look But Don't Touch](./practice/sql/look-but-don-t-touch) | SQL | Easy | 2026-08-11 |
 | [The Longest Take](./practice/sql/the-longest-take) | SQL | Hard | 2026-08-11 |
 | [All Green](./practice/sql/all-green) | SQL | Easy | 2026-08-11 |
 | [Good Enough to Ship](./practice/sql/good-enough-to-ship) | SQL | Medium | 2026-08-11 |
