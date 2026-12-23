@@ -71,7 +71,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [High Volume Batch Jobs](./practice/spark/high-volume-batch-jobs) | Spark | Medium | 2026-11-10 |
 | [Taking Its Sweet Time](./practice/spark/taking-its-sweet-time) | Spark | Medium | 2026-11-10 |
 | [Low Throughput Pipelines](./practice/spark/low-throughput-pipelines) | Spark | Medium | 2026-11-10 |
-| [Top 10 CPU-Heavy Nodes](./practice/spark/top-10-cpu-heavy-nodes) | Spark | Easy | 2026-11-10 |
+| [Under Heavy Load](./practice/spark/under-heavy-load) | Spark | Easy | 2026-11-10 |
 | [Largest Single Cloud Cost](./practice/spark/largest-single-cloud-cost) | Spark | Medium | 2026-11-10 |
 | [The Holiday Top Shelf](./practice/spark/the-holiday-top-shelf) | Spark | Hard | 2026-11-10 |
 | [Low Uptime Services](./practice/spark/low-uptime-services) | Spark | Easy | 2026-11-10 |
