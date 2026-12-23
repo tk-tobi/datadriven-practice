@@ -319,7 +319,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [No Gaps](./practice/sql/no-gaps) | SQL | Easy | 2026-06-10 |
 | [Return on a Glance](./practice/sql/return-on-a-glance) | SQL | Medium | 2026-06-10 |
 | [All Told](./practice/python/all-told) | Python | Easy | 2026-06-09 |
-| [Column Range](./practice/python/column-range) | Python | Easy | 2026-06-09 |
+| [Opposite Ends](./practice/python/opposite-ends) | Python | Easy | 2026-06-09 |
 | [High Water Mark](./practice/python/high-water-mark) | Python | Easy | 2026-06-09 |
 | [Find Mode](./practice/python/find-mode) | Python | Easy | 2026-06-09 |
 | [Above the Rest](./practice/sql/above-the-rest) | SQL | Medium | 2026-06-09 |
