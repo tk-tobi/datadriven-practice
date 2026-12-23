@@ -1,8 +1,8 @@
-# Weekly Build Status Report
+# A Week of Endings
 
-*Every CI run, bucketed by week.*
+*Not every dead build failed*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/weekly_build_status_report)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/a_week_of_endings)
 
 ## How it went
 
