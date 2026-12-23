@@ -1,8 +1,8 @@
-# The Window Cleaner
+# No Familiar Faces
 
-*Keep it fresh, keep it unique.*
+*Seeing you again ruins everything*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_window_cleaner)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/no_familiar_faces)
 
 ## How it went
 
