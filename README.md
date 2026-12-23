@@ -272,7 +272,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Provider Cost Change H1](./practice/sql/provider-cost-change-h1) | SQL | Medium | 2026-07-04 |
 | [Activity Histogram](./practice/sql/activity-histogram) | SQL | Easy | 2026-07-04 |
 | [Where the Buck Stops](./practice/python/where-the-buck-stops) | Python | Medium | 2026-07-04 |
-| [Power Users by Session Activity](./practice/sql/power-users-by-session-activity) | SQL | Medium | 2026-07-04 |
+| [Down the Rabbit Hole](./practice/sql/down-the-rabbit-hole) | SQL | Medium | 2026-07-04 |
 | [Long Time No See](./practice/sql/long-time-no-see) | SQL | Hard | 2026-07-03 |
 | [One Door Each](./practice/data_modeling/one-door-each) | Data Modeling | Medium | 2026-07-03 |
 | [Above the Fold](./practice/sql/above-the-fold) | SQL | Medium | 2026-07-03 |
