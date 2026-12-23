@@ -215,7 +215,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Second Purchase](./practice/sql/second-purchase) | SQL | Medium | 2026-07-30 |
 | [Alert Severity](./practice/sql/alert-severity) | SQL | Hard | 2026-07-30 |
 | [Cost Efficiency Variance](./practice/sql/cost-efficiency-variance) | SQL | Hard | 2026-07-28 |
-| [Campaign Bookend Engagement](./practice/sql/campaign-bookend-engagement) | SQL | Hard | 2026-07-27 |
+| [Big Hello, Big Goodbye](./practice/sql/big-hello-big-goodbye) | SQL | Hard | 2026-07-27 |
 | [Tiers of Want](./practice/sql/tiers-of-want) | SQL | Hard | 2026-07-25 |
 | [Top Average By Region](./practice/sql/top-average-by-region) | SQL | Easy | 2026-07-23 |
 | [Even the Silent Ones](./practice/sql/even-the-silent-ones) | SQL | Hard | 2026-07-23 |
