@@ -39,7 +39,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Speed and Substance](./practice/sql/speed-and-substance) | SQL | Hard | 2026-11-11 |
 | [Famous Last Words](./practice/sql/famous-last-words) | SQL | Medium | 2026-11-11 |
 | [The Shape of the Year](./practice/sql/the-shape-of-the-year) | SQL | Medium | 2026-11-11 |
-| [Repeat Offenders of the Search Bar](./practice/spark/repeat-offenders-of-the-search-bar) | Spark | Medium | 2026-11-11 |
+| [The Same Stranger](./practice/spark/the-same-stranger) | Spark | Medium | 2026-11-11 |
 | [The Same Stranger](./practice/sql/the-same-stranger) | SQL | Medium | 2026-11-11 |
 | [The Steady Few](./practice/spark/the-steady-few) | Spark | Medium | 2026-11-11 |
 | [The Steady Few](./practice/sql/the-steady-few) | SQL | Medium | 2026-11-11 |
