@@ -270,7 +270,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [The Unbroken Line](./practice/python/the-unbroken-line) | Python | Hard | 2026-07-04 |
 | [Time Served](./practice/sql/time-served) | SQL | Medium | 2026-07-04 |
 | [A Cloud for All Seasons](./practice/sql/a-cloud-for-all-seasons) | SQL | Medium | 2026-07-04 |
-| [Activity Histogram](./practice/sql/activity-histogram) | SQL | Easy | 2026-07-04 |
+| [Strangers and Regulars](./practice/sql/strangers-and-regulars) | SQL | Easy | 2026-07-04 |
 | [Where the Buck Stops](./practice/python/where-the-buck-stops) | Python | Medium | 2026-07-04 |
 | [Down the Rabbit Hole](./practice/sql/down-the-rabbit-hole) | SQL | Medium | 2026-07-04 |
 | [Long Time No See](./practice/sql/long-time-no-see) | SQL | Hard | 2026-07-03 |
