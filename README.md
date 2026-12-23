@@ -130,7 +130,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Schema Checker](./practice/python/schema-checker) | Python | Easy | 2026-08-25 |
 | [Transaction Source Features](./practice/sql/transaction-source-features) | SQL | Medium | 2026-08-25 |
 | [Distinct Product Categories](./practice/sql/distinct-product-categories) | SQL | Easy | 2026-08-25 |
-| [Content Types by Creator](./practice/sql/content-types-by-creator) | SQL | Easy | 2026-08-25 |
+| [Pilot Season](./practice/sql/pilot-season) | SQL | Easy | 2026-08-25 |
 | [Service Roll Call](./practice/sql/service-roll-call) | SQL | Easy | 2026-08-25 |
 | [Window Shopping](./practice/sql/window-shopping) | SQL | Hard | 2026-08-23 |
 | [The Long Way Back](./practice/sql/the-long-way-back) | SQL | Hard | 2026-08-23 |
