@@ -1,8 +1,8 @@
-# The Dependency Resolver
+# After You
 
-*Everything depends on everything.*
+*Both tasks said the same thing*
 
-[Python · Hard · on DataDriven](https://datadriven.io/problems/the_dependency_resolver)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/after_you)
 
 ## How it went
 
