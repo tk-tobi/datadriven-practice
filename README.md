@@ -339,7 +339,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [The Last Few](./practice/python/the-last-few) | Python | Easy | 2026-05-28 |
 | [Birds of a Feather](./practice/python/birds-of-a-feather) | Python | Medium | 2026-05-28 |
 | [The Ones That Count](./practice/python/the-ones-that-count) | Python | Easy | 2026-05-28 |
-| [Auth Endpoint Callers](./practice/sql/auth-endpoint-callers) | SQL | Easy | 2026-05-28 |
+| [Comings and Goings](./practice/sql/comings-and-goings) | SQL | Easy | 2026-05-28 |
 | [Annual Pipeline Failures](./practice/sql/annual-pipeline-failures) | SQL | Medium | 2026-05-28 |
 | [The Loudest Service](./practice/sql/the-loudest-service) | SQL | Easy | 2026-05-28 |
 | [Act Your Age](./practice/sql/act-your-age) | SQL | Easy | 2026-05-28 |
