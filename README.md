@@ -212,7 +212,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Keep Most Recent Record](./practice/sql/keep-most-recent-record) | SQL | Medium | 2026-07-30 |
 | [Kings for a Day](./practice/sql/kings-for-a-day) | SQL | Hard | 2026-07-30 |
 | [Nth Highest Salary Per Department](./practice/sql/nth-highest-salary-per-department) | SQL | Medium | 2026-07-30 |
-| [Second Purchase](./practice/sql/second-purchase) | SQL | Medium | 2026-07-30 |
+| [The Second Time Around](./practice/sql/the-second-time-around) | SQL | Medium | 2026-07-30 |
 | [Alert Severity](./practice/sql/alert-severity) | SQL | Hard | 2026-07-30 |
 | [Cost Efficiency Variance](./practice/sql/cost-efficiency-variance) | SQL | Hard | 2026-07-28 |
 | [Big Hello, Big Goodbye](./practice/sql/big-hello-big-goodbye) | SQL | Hard | 2026-07-27 |
