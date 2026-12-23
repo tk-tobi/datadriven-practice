@@ -37,7 +37,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Unused Read Tokens](./practice/spark/unused-read-tokens) | Spark | Easy | 2026-11-13 |
 | [The Single Bit](./practice/python/the-single-bit) | Python | Easy | 2026-11-11 |
 | [Speed and Substance](./practice/sql/speed-and-substance) | SQL | Hard | 2026-11-11 |
-| [Non-Trivial Fatal Errors](./practice/sql/non-trivial-fatal-errors) | SQL | Medium | 2026-11-11 |
+| [Famous Last Words](./practice/sql/famous-last-words) | SQL | Medium | 2026-11-11 |
 | [The Shape of the Year](./practice/sql/the-shape-of-the-year) | SQL | Medium | 2026-11-11 |
 | [Repeat Offenders of the Search Bar](./practice/spark/repeat-offenders-of-the-search-bar) | Spark | Medium | 2026-11-11 |
 | [Repeat Offenders of the Search Bar](./practice/sql/repeat-offenders-of-the-search-bar) | SQL | Medium | 2026-11-11 |
