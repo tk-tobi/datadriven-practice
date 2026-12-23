@@ -322,7 +322,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Column Range](./practice/python/column-range) | Python | Easy | 2026-06-09 |
 | [High Water Mark](./practice/python/high-water-mark) | Python | Easy | 2026-06-09 |
 | [Find Mode](./practice/python/find-mode) | Python | Easy | 2026-06-09 |
-| [Above Average](./practice/sql/above-average) | SQL | Medium | 2026-06-09 |
+| [Above the Rest](./practice/sql/above-the-rest) | SQL | Medium | 2026-06-09 |
 | [Average Sessions Per User](./practice/sql/average-sessions-per-user) | SQL | Easy | 2026-06-09 |
 | [Nobody's Pager](./practice/sql/nobody-s-pager) | SQL | Easy | 2026-06-09 |
 | [Years in the Cloud](./practice/sql/years-in-the-cloud) | SQL | Easy | 2026-06-09 |
