@@ -1,8 +1,8 @@
-# The Rolling Peak
+# A Good Run
 
-*The sweetest stretch in the sequence.*
+*Your best week had a Monday*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_rolling_peak)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/a_good_run)
 
 ## How it went
 

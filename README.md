@@ -302,7 +302,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Cloud Cost Trend Analysis](./practice/sql/cloud-cost-trend-analysis) | SQL | Medium | 2026-06-15 |
 | [Bargains and Budget-Busters](./practice/sql/bargains-and-budget-busters) | SQL | Hard | 2026-06-15 |
 | [7-Check Rolling Average](./practice/sql/7-check-rolling-average) | SQL | Medium | 2026-06-15 |
-| [The Rolling Peak](./practice/python/the-rolling-peak) | Python | Medium | 2026-06-14 |
+| [A Good Run](./practice/python/a-good-run) | Python | Medium | 2026-06-14 |
 | [No Familiar Faces](./practice/python/no-familiar-faces) | Python | Medium | 2026-06-12 |
 | [Rock Bottom](./practice/sql/rock-bottom) | SQL | Medium | 2026-06-12 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-06-12 |
