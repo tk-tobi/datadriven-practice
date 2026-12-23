@@ -1,8 +1,8 @@
-# Market Share
+# While Supplies Lasted
 
-*Every category wants a bigger slice.*
+*The empty shelves made us rich*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/market_share)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/while_supplies_lasted)
 
 ## How it went
 
