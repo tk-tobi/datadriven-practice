@@ -146,7 +146,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [The Runner-Up](./practice/python/the-runner-up) | Python | Medium | 2026-08-19 |
 | [The Shifting Standard](./practice/python/the-shifting-standard) | Python | Medium | 2026-08-19 |
 | [The Infection Spread](./practice/python/the-infection-spread) | Python | Hard | 2026-08-19 |
-| [Into One Stream](./practice/python/into-one-stream) | Python | Easy | 2026-08-19 |
+| [Some Came Alone](./practice/python/some-came-alone) | Python | Easy | 2026-08-19 |
 | [Letters in the Noise](./practice/python/letters-in-the-noise) | Python | Hard | 2026-08-19 |
 | [The Shortlist](./practice/python/the-shortlist) | Python | Hard | 2026-08-15 |
 | [The Indivisibles](./practice/python/the-indivisibles) | Python | Medium | 2026-08-15 |
