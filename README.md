@@ -202,7 +202,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [The Crowded Hour](./practice/sql/the-crowded-hour) | SQL | Hard | 2026-08-03 |
 | [The Upper Rungs](./practice/sql/the-upper-rungs) | SQL | Easy | 2026-07-31 |
 | [Largest Group](./practice/sql/largest-group) | SQL | Easy | 2026-07-31 |
-| [Campaign Conversion Window](./practice/sql/campaign-conversion-window) | SQL | Hard | 2026-07-31 |
+| [Seven Days Later](./practice/sql/seven-days-later) | SQL | Hard | 2026-07-31 |
 | [Then and Now](./practice/sql/then-and-now) | SQL | Hard | 2026-07-30 |
 | [Below the Peaks](./practice/sql/below-the-peaks) | SQL | Medium | 2026-07-30 |
 | [Top Campaign by User Revenue](./practice/sql/top-campaign-by-user-revenue) | SQL | Medium | 2026-07-30 |

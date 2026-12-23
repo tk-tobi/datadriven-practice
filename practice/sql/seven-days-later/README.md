@@ -1,8 +1,8 @@
-# Campaign Conversion Window
+# Seven Days Later
 
-*A narrow window between impression and action.*
+*The most clicked ad sold nothing*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/campaign_conversion_window)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/seven_days_later)
 
 ## How it went
 
