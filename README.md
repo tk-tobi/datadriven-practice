@@ -217,7 +217,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Cost Efficiency Variance](./practice/sql/cost-efficiency-variance) | SQL | Hard | 2026-07-28 |
 | [Big Hello, Big Goodbye](./practice/sql/big-hello-big-goodbye) | SQL | Hard | 2026-07-27 |
 | [Tiers of Want](./practice/sql/tiers-of-want) | SQL | Hard | 2026-07-25 |
-| [Top Average By Region](./practice/sql/top-average-by-region) | SQL | Easy | 2026-07-23 |
+| [The Splurge](./practice/sql/the-splurge) | SQL | Easy | 2026-07-23 |
 | [Even the Silent Ones](./practice/sql/even-the-silent-ones) | SQL | Hard | 2026-07-23 |
 | [The Roster](./practice/sql/the-roster) | SQL | Easy | 2026-07-23 |
 | [While Supplies Lasted](./practice/sql/while-supplies-lasted) | SQL | Hard | 2026-07-23 |
