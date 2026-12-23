@@ -323,7 +323,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [High Water Mark](./practice/python/high-water-mark) | Python | Easy | 2026-06-09 |
 | [Find Mode](./practice/python/find-mode) | Python | Easy | 2026-06-09 |
 | [Above the Rest](./practice/sql/above-the-rest) | SQL | Medium | 2026-06-09 |
-| [Average Sessions Per User](./practice/sql/average-sessions-per-user) | SQL | Easy | 2026-06-09 |
+| [Back at the Store](./practice/sql/back-at-the-store) | SQL | Easy | 2026-06-09 |
 | [Nobody's Pager](./practice/sql/nobody-s-pager) | SQL | Easy | 2026-06-09 |
 | [Years in the Cloud](./practice/sql/years-in-the-cloud) | SQL | Easy | 2026-06-09 |
 | [Rehearsal for Disaster](./practice/sql/rehearsal-for-disaster) | SQL | Easy | 2026-06-09 |
