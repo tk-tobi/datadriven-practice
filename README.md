@@ -297,7 +297,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Who Stayed](./practice/sql/who-stayed) | SQL | Hard | 2026-06-18 |
 | [The Freshest Record](./practice/sql/the-freshest-record) | SQL | Medium | 2026-06-18 |
 | [The Blind Spot](./practice/sql/the-blind-spot) | SQL | Hard | 2026-06-17 |
-| [The Row Count Surprise](./practice/sql/the-row-count-surprise) | SQL | Easy | 2026-06-15 |
+| [The Unmatched](./practice/sql/the-unmatched) | SQL | Easy | 2026-06-15 |
 | [Fresh Trouble](./practice/sql/fresh-trouble) | SQL | Medium | 2026-06-15 |
 | [Shifting Clouds](./practice/sql/shifting-clouds) | SQL | Medium | 2026-06-15 |
 | [Bargains and Budget-Busters](./practice/sql/bargains-and-budget-busters) | SQL | Hard | 2026-06-15 |
