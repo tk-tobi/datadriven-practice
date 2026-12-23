@@ -119,7 +119,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [What's in a Name](./practice/sql/what-s-in-a-name) | SQL | Hard | 2026-09-01 |
 | [Twice Over](./practice/sql/twice-over) | SQL | Medium | 2026-09-01 |
 | [The Well-Defended Borders](./practice/sql/the-well-defended-borders) | SQL | Medium | 2026-08-25 |
-| [Early 2026 Data Pipelines](./practice/sql/early-year-data-pipelines) | SQL | Easy | 2026-08-25 |
+| [Worse Than Nothing](./practice/sql/worse-than-nothing) | SQL | Easy | 2026-08-25 |
 | [What Won't Convert](./practice/python/what-won-t-convert) | Python | Medium | 2026-08-25 |
 | [The Last Known Good](./practice/python/the-last-known-good) | Python | Medium | 2026-08-25 |
 | [The Dominant Signal](./practice/python/the-dominant-signal) | Python | Medium | 2026-08-25 |
