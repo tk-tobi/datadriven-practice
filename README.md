@@ -126,7 +126,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [The Apprentices Still in the Forge](./practice/sql/the-apprentices-still-in-the-forge) | SQL | Easy | 2026-08-25 |
 | [Parse Log Line](./practice/python/parse-log-line) | Python | Medium | 2026-08-25 |
 | [Heavy Namespaces](./practice/sql/heavy-namespaces) | SQL | Easy | 2026-08-25 |
-| [Memory-Heavy Pods](./practice/sql/memory-heavy-pods) | SQL | Easy | 2026-08-25 |
+| [The Middleweights](./practice/sql/the-middleweights) | SQL | Easy | 2026-08-25 |
 | [Refused Entry](./practice/python/refused-entry) | Python | Easy | 2026-08-25 |
 | [The Missing Middle](./practice/sql/the-missing-middle) | SQL | Medium | 2026-08-25 |
 | [Making the Menu](./practice/sql/making-the-menu) | SQL | Easy | 2026-08-25 |
