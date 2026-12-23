@@ -221,7 +221,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Even the Silent Ones](./practice/sql/even-the-silent-ones) | SQL | Hard | 2026-07-23 |
 | [The Roster](./practice/sql/the-roster) | SQL | Easy | 2026-07-23 |
 | [Market Share](./practice/sql/market-share) | SQL | Hard | 2026-07-23 |
-| [The Standings](./practice/sql/the-standings) | SQL | Medium | 2026-07-23 |
+| [Battle of the Aisles](./practice/sql/battle-of-the-aisles) | SQL | Medium | 2026-07-23 |
 | [Team Cost Allocation Comparison](./practice/sql/team-cost-allocation-comparison) | SQL | Hard | 2026-07-23 |
 | [7-Day Onboarding Conversion](./practice/sql/7-day-onboarding-conversion) | SQL | Hard | 2026-07-22 |
 | [Active User Penetration Rate](./practice/sql/active-user-penetration-rate) | SQL | Medium | 2026-07-22 |
