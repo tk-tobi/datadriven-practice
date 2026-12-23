@@ -1,8 +1,8 @@
-# The Never-Ending Sequence
+# Try Again Later
 
-*Sequence that keeps going. Follow it.*
+*The last two waits teamed up*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_never_ending_sequence)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/try_again_later)
 
 ## How it went
 
