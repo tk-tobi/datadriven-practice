@@ -88,7 +88,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [The Blast Radius](./practice/sql/the-blast-radius) | SQL | Hard | 2026-11-10 |
 | [Where the Fleet Lives](./practice/sql/where-the-fleet-lives) | SQL | Hard | 2026-11-10 |
 | [The Stable and the Restless](./practice/sql/the-stable-and-the-restless) | SQL | Hard | 2026-11-10 |
-| [Users With Purchase Events](./practice/sql/users-with-purchase-events) | SQL | Easy | 2026-11-10 |
+| [Proof of Purchase](./practice/sql/proof-of-purchase) | SQL | Easy | 2026-11-10 |
 | [Top Metric Values](./practice/sql/top-metric-values) | SQL | Easy | 2026-11-10 |
 | [Changing the Locks](./practice/sql/changing-the-locks) | SQL | Easy | 2026-11-10 |
 | [Regional Status](./practice/sql/regional-status) | SQL | Hard | 2026-11-10 |
