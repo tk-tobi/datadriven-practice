@@ -80,7 +80,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Roll Call](./practice/spark/roll-call) | Spark | Easy | 2026-11-10 |
 | [Welcome Wagon](./practice/spark/welcome-wagon) | Spark | Easy | 2026-11-10 |
 | [Ship It or Skip It](./practice/spark/ship-it-or-skip-it) | Spark | Easy | 2026-11-10 |
-| [User Devices](./practice/spark/user-devices) | Spark | Medium | 2026-11-10 |
+| [Signed In Elsewhere](./practice/spark/signed-in-elsewhere) | Spark | Medium | 2026-11-10 |
 | [The Conversion Story](./practice/sql/the-conversion-story) | SQL | Hard | 2026-11-10 |
 | [Actually Available](./practice/sql/actually-available) | SQL | Easy | 2026-11-10 |
 | [Average Compensation by Department and Status](./practice/sql/average-compensation-by-department-and-status) | SQL | Hard | 2026-11-10 |
