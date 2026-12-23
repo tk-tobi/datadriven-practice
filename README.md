@@ -209,7 +209,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Dirty Tables](./practice/sql/dirty-tables) | SQL | Hard | 2026-07-30 |
 | [Love at First Ad](./practice/sql/love-at-first-ad) | SQL | Medium | 2026-07-30 |
 | [The Final Sale](./practice/sql/the-final-sale) | SQL | Hard | 2026-07-30 |
-| [Keep Most Recent Record](./practice/sql/keep-most-recent-record) | SQL | Medium | 2026-07-30 |
+| [Last One In](./practice/sql/last-one-in) | SQL | Medium | 2026-07-30 |
 | [Kings for a Day](./practice/sql/kings-for-a-day) | SQL | Hard | 2026-07-30 |
 | [Nth Highest Salary Per Department](./practice/sql/nth-highest-salary-per-department) | SQL | Medium | 2026-07-30 |
 | [The Second Time Around](./practice/sql/the-second-time-around) | SQL | Medium | 2026-07-30 |
