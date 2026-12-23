@@ -1,6 +1,6 @@
 # Top Endpoint by Power Users
 
-*Power users have a favorite endpoint.*
+*Some endpoints draw a crowd.*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/top_endpoint_by_power_users)
 
