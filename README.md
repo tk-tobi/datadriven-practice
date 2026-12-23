@@ -27,7 +27,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [A Year to Forget](./practice/spark/a-year-to-forget) | Spark | Hard | 2026-11-17 |
 | [The Shape of a User](./practice/spark/the-shape-of-a-user) | Spark | Medium | 2026-11-16 |
 | [Slow Production Deploys](./practice/spark/slow-production-deploys) | Spark | Medium | 2026-11-15 |
-| [Completion Rate](./practice/spark/completion-rate) | Spark | Hard | 2026-11-13 |
+| [Unfinished Territory](./practice/spark/unfinished-territory) | Spark | Hard | 2026-11-13 |
 | [Proof of Presence](./practice/spark/proof-of-presence) | Spark | Hard | 2026-11-13 |
 | [Pilot Season](./practice/spark/pilot-season) | Spark | Easy | 2026-11-13 |
 | [The Apprentices Still in the Forge](./practice/spark/the-apprentices-still-in-the-forge) | Spark | Easy | 2026-11-13 |
