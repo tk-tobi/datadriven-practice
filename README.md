@@ -24,7 +24,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
 | [Months in Motion](./practice/sql/months-in-motion) | SQL | Medium | 2026-12-19 |
-| [Services With Most Checks in 2025](./practice/spark/services-with-most-checks-in-year-1) | Spark | Hard | 2026-11-17 |
+| [A Year to Forget](./practice/spark/a-year-to-forget) | Spark | Hard | 2026-11-17 |
 | [The Shape of a User](./practice/spark/the-shape-of-a-user) | Spark | Medium | 2026-11-16 |
 | [Slow Production Deploys](./practice/spark/slow-production-deploys) | Spark | Medium | 2026-11-15 |
 | [Completion Rate](./practice/spark/completion-rate) | Spark | Hard | 2026-11-13 |
