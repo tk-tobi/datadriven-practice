@@ -1,8 +1,8 @@
-# Batch Records
+# The Last Few
 
-*Too many at once. Break them into groups.*
+*Every group before them was full*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/batch_records)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/the_last_few)
 
 ## How it went
 
