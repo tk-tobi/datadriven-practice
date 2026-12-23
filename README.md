@@ -325,7 +325,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Above Average](./practice/sql/above-average) | SQL | Medium | 2026-06-09 |
 | [Average Sessions Per User](./practice/sql/average-sessions-per-user) | SQL | Easy | 2026-06-09 |
 | [Nobody's Pager](./practice/sql/nobody-s-pager) | SQL | Easy | 2026-06-09 |
-| [Annual Cloud Spend Summary](./practice/sql/annual-cloud-spend-summary) | SQL | Easy | 2026-06-09 |
+| [Years in the Cloud](./practice/sql/years-in-the-cloud) | SQL | Easy | 2026-06-09 |
 | [All Infra Regions](./practice/sql/all-infra-regions) | SQL | Easy | 2026-06-09 |
 | [In Good Standing](./practice/sql/in-good-standing) | SQL | Medium | 2026-06-09 |
 | [Open for Business](./practice/data_modeling/open-for-business) | Data Modeling | Medium | 2026-06-08 |
