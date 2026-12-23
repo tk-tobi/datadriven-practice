@@ -165,7 +165,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-08-11 |
 | [Tokens With Non-Read Scope Prefix](./practice/sql/tokens-with-non-read-scope-prefix) | SQL | Easy | 2026-08-11 |
 | [The Longest Take](./practice/sql/the-longest-take) | SQL | Hard | 2026-08-11 |
-| [Top Repos by Successful Builds](./practice/sql/top-repos-by-successful-builds) | SQL | Easy | 2026-08-11 |
+| [All Green](./practice/sql/all-green) | SQL | Easy | 2026-08-11 |
 | [Good Enough to Ship](./practice/sql/good-enough-to-ship) | SQL | Medium | 2026-08-11 |
 | [Top 2 Busiest API Slots](./practice/sql/top-2-busiest-api-slots) | SQL | Hard | 2026-08-11 |
 | [Servers Returning to Origin](./practice/sql/servers-returning-to-origin) | SQL | Medium | 2026-08-11 |
