@@ -233,7 +233,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [A Week of Endings](./practice/sql/a-week-of-endings) | SQL | Hard | 2026-07-20 |
 | [Best Day for Ad Revenue](./practice/sql/best-day-for-ad-revenue) | SQL | Medium | 2026-07-20 |
 | [Two Sides of the Ledger](./practice/sql/two-sides-of-the-ledger) | SQL | Hard | 2026-07-20 |
-| [Same First and Last Reply Target](./practice/sql/same-first-and-last-reply-target) | SQL | Hard | 2026-07-20 |
+| [Back Where We Started](./practice/sql/back-where-we-started) | SQL | Hard | 2026-07-20 |
 | [App Stability by Region](./practice/sql/app-stability-by-region) | SQL | Medium | 2026-07-20 |
 | [Honeymoon Phase](./practice/sql/honeymoon-phase) | SQL | Medium | 2026-07-20 |
 | [The Fault Lines](./practice/sql/the-fault-lines) | SQL | Medium | 2026-07-20 |
