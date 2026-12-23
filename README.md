@@ -301,7 +301,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Daily Error Count Change](./practice/sql/daily-error-count-change) | SQL | Medium | 2026-06-15 |
 | [Cloud Cost Trend Analysis](./practice/sql/cloud-cost-trend-analysis) | SQL | Medium | 2026-06-15 |
 | [Bargains and Budget-Busters](./practice/sql/bargains-and-budget-busters) | SQL | Hard | 2026-06-15 |
-| [7-Check Rolling Average](./practice/sql/7-check-rolling-average) | SQL | Medium | 2026-06-15 |
+| [Slow to Answer](./practice/sql/slow-to-answer) | SQL | Medium | 2026-06-15 |
 | [A Good Run](./practice/python/a-good-run) | Python | Medium | 2026-06-14 |
 | [No Familiar Faces](./practice/python/no-familiar-faces) | Python | Medium | 2026-06-12 |
 | [Rock Bottom](./practice/sql/rock-bottom) | SQL | Medium | 2026-06-12 |
