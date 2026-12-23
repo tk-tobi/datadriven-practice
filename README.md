@@ -63,7 +63,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Average Search Endpoint Latency](./practice/spark/average-search-endpoint-latency) | Spark | Easy | 2026-11-10 |
 | [Content Duration Snapshot](./practice/spark/content-duration-snapshot) | Spark | Easy | 2026-11-10 |
 | [Content Published in 2026](./practice/spark/content-published-in-year) | Spark | Medium | 2026-11-10 |
-| [Disabled Feature Flags](./practice/spark/disabled-feature-flags) | Spark | Easy | 2026-11-10 |
+| [Dead Switches](./practice/spark/dead-switches) | Spark | Easy | 2026-11-10 |
 | [Targeted Ad Campaigns](./practice/spark/targeted-ad-campaigns) | Spark | Easy | 2026-11-10 |
 | [The Elite](./practice/spark/the-elite) | Spark | Easy | 2026-11-10 |
 | [Compute Nodes in Key Regions](./practice/spark/compute-nodes-in-key-regions) | Spark | Easy | 2026-11-10 |
