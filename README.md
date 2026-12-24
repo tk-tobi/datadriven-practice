@@ -32,7 +32,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Pilot Season](./practice/spark/pilot-season) | Spark | Easy | 2026-11-13 |
 | [Working Models](./practice/spark/working-models) | Spark | Easy | 2026-11-13 |
 | [Timeout Status Records](./practice/spark/timeout-status-records) | Spark | Easy | 2026-11-13 |
-| [Nodes in Target Regions](./practice/spark/nodes-in-target-regions) | Spark | Easy | 2026-11-13 |
+| [Before the Maintenance Window](./practice/spark/before-the-maintenance-window) | Spark | Easy | 2026-11-13 |
 | [Quick to Answer](./practice/spark/quick-to-answer) | Spark | Easy | 2026-11-13 |
 | [Keys Never Turned](./practice/spark/keys-never-turned) | Spark | Easy | 2026-11-13 |
 | [Raised by Twos](./practice/python/raised-by-twos) | Python | Easy | 2026-11-11 |
