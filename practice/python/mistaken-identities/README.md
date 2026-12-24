@@ -1,8 +1,8 @@
-# The Character Clans
+# Mistaken Identities
 
-*Words sharing the same letters belong to the same clan.*
+*Typos travel in packs*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_character_clans)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/mistaken_identities)
 
 ## How it went
 

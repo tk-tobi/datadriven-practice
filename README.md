@@ -344,7 +344,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [The Loudest Service](./practice/sql/the-loudest-service) | SQL | Easy | 2026-05-28 |
 | [Act Your Age](./practice/sql/act-your-age) | SQL | Easy | 2026-05-28 |
 | [The Shop Window](./practice/sql/the-shop-window) | SQL | Medium | 2026-05-28 |
-| [The Character Clans](./practice/python/the-character-clans) | Python | Easy | 2026-05-26 |
+| [Mistaken Identities](./practice/python/mistaken-identities) | Python | Easy | 2026-05-26 |
 | [Getting Even](./practice/python/getting-even) | Python | Easy | 2026-05-26 |
 | [Peak Concurrent Batch Jobs](./practice/sql/peak-concurrent-batch-jobs) | SQL | Medium | 2026-05-25 |
 | [The Calendar Sort](./practice/python/the-calendar-sort) | Python | Easy | 2026-05-25 |
