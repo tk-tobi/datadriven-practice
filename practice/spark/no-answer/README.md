@@ -1,8 +1,8 @@
-# Timeout Status Records
+# No Answer
 
-*Unknown status in the health records.*
+*We asked the servers if they were okay*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/timeout_status_records)
+[Spark · Easy · on DataDriven](https://datadriven.io/problems/no_answer)
 
 ## How it went
 

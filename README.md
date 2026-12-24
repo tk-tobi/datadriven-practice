@@ -31,7 +31,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Proof of Presence](./practice/spark/proof-of-presence) | Spark | Hard | 2026-11-13 |
 | [Pilot Season](./practice/spark/pilot-season) | Spark | Easy | 2026-11-13 |
 | [Working Models](./practice/spark/working-models) | Spark | Easy | 2026-11-13 |
-| [Timeout Status Records](./practice/spark/timeout-status-records) | Spark | Easy | 2026-11-13 |
+| [No Answer](./practice/spark/no-answer) | Spark | Easy | 2026-11-13 |
 | [Before the Maintenance Window](./practice/spark/before-the-maintenance-window) | Spark | Easy | 2026-11-13 |
 | [Quick to Answer](./practice/spark/quick-to-answer) | Spark | Easy | 2026-11-13 |
 | [Keys Never Turned](./practice/spark/keys-never-turned) | Spark | Easy | 2026-11-13 |
