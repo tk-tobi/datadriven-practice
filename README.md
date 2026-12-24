@@ -346,7 +346,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [The Shop Window](./practice/sql/the-shop-window) | SQL | Medium | 2026-05-28 |
 | [Mistaken Identities](./practice/python/mistaken-identities) | Python | Easy | 2026-05-26 |
 | [Getting Even](./practice/python/getting-even) | Python | Easy | 2026-05-26 |
-| [Peak Concurrent Batch Jobs](./practice/sql/peak-concurrent-batch-jobs) | SQL | Medium | 2026-05-25 |
+| [Every Last Worker](./practice/sql/every-last-worker) | SQL | Medium | 2026-05-25 |
 | [The Calendar Sort](./practice/python/the-calendar-sort) | Python | Easy | 2026-05-25 |
 | [Second Fiddle](./practice/sql/second-fiddle) | SQL | Medium | 2026-05-19 |
 | [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-05-19 |
