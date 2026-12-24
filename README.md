@@ -66,7 +66,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Dead Switches](./practice/spark/dead-switches) | Spark | Easy | 2026-11-10 |
 | [Targeted Ad Campaigns](./practice/spark/targeted-ad-campaigns) | Spark | Easy | 2026-11-10 |
 | [The Elite](./practice/spark/the-elite) | Spark | Easy | 2026-11-10 |
-| [Compute Nodes in Key Regions](./practice/spark/compute-nodes-in-key-regions) | Spark | Easy | 2026-11-10 |
+| [Standing Room Only](./practice/spark/standing-room-only) | Spark | Easy | 2026-11-10 |
 | [Before the East Goes Dark](./practice/spark/before-the-east-goes-dark) | Spark | Easy | 2026-11-10 |
 | [Heavy Lifting](./practice/spark/heavy-lifting) | Spark | Medium | 2026-11-10 |
 | [Taking Its Sweet Time](./practice/spark/taking-its-sweet-time) | Spark | Medium | 2026-11-10 |
