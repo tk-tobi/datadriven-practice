@@ -224,7 +224,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Battle of the Aisles](./practice/sql/battle-of-the-aisles) | SQL | Medium | 2026-07-23 |
 | [Unaccounted For](./practice/sql/unaccounted-for) | SQL | Hard | 2026-07-23 |
 | [Thirty Days to Return](./practice/sql/thirty-days-to-return) | SQL | Hard | 2026-07-22 |
-| [Active User Penetration Rate](./practice/sql/active-user-penetration-rate) | SQL | Medium | 2026-07-22 |
+| [The Screens Left Behind](./practice/sql/the-screens-left-behind) | SQL | Medium | 2026-07-22 |
 | [The Notification That Paid Off](./practice/sql/the-notification-that-paid-off) | SQL | Easy | 2026-07-22 |
 | [Still Ringing at Midnight](./practice/sql/still-ringing-at-midnight) | SQL | Hard | 2026-07-22 |
 | [Earning Their Keep](./practice/sql/earning-their-keep) | SQL | Hard | 2026-07-22 |

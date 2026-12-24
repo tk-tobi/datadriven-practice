@@ -1,8 +1,8 @@
-# Active User Penetration Rate
+# The Screens Left Behind
 
-*How much of the user base is actually alive?*
+*You only ever loved the phone*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/active_user_penetration_rate)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_screens_left_behind)
 
 ## How it went
 
