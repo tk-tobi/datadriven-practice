@@ -58,7 +58,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [The Ad Ledger](./practice/spark/the-ad-ledger) | Spark | Easy | 2026-11-10 |
 | [Old Enough to Question](./practice/spark/old-enough-to-question) | Spark | Easy | 2026-11-10 |
 | [Low-Byte CDN Responses](./practice/spark/low-byte-cdn-responses) | Spark | Easy | 2026-11-10 |
-| [Auth Service Health Checks](./practice/spark/auth-service-health-checks) | Spark | Easy | 2026-11-10 |
+| [A Faltering Pulse](./practice/spark/a-faltering-pulse) | Spark | Easy | 2026-11-10 |
 | [Busy Enough](./practice/spark/busy-enough) | Spark | Easy | 2026-11-10 |
 | [Average Search Endpoint Latency](./practice/spark/average-search-endpoint-latency) | Spark | Easy | 2026-11-10 |
 | [Content Duration Snapshot](./practice/spark/content-duration-snapshot) | Spark | Easy | 2026-11-10 |
