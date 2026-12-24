@@ -1,6 +1,6 @@
 # Session Page View Distance
 
-*Where a visit begins, and where it lands.*
+*How a first visit measures up against the latest.*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/session_page_view_distance)
 
