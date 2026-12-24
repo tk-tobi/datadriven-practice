@@ -91,7 +91,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Proof of Purchase](./practice/sql/proof-of-purchase) | SQL | Easy | 2026-11-10 |
 | [People by the Numbers](./practice/sql/people-by-the-numbers) | SQL | Easy | 2026-11-10 |
 | [Changing the Locks](./practice/sql/changing-the-locks) | SQL | Easy | 2026-11-10 |
-| [Regional Status](./practice/sql/regional-status) | SQL | Hard | 2026-11-10 |
+| [Short Staffed](./practice/sql/short-staffed) | SQL | Hard | 2026-11-10 |
 | [Also Known As](./practice/spark/also-known-as) | Spark | Easy | 2026-11-09 |
 | [Here Today](./practice/sql/here-today) | SQL | Medium | 2026-11-09 |
 | [The Flagged Months](./practice/sql/the-flagged-months) | SQL | Easy | 2026-11-09 |
