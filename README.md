@@ -60,7 +60,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Suspiciously Light](./practice/spark/suspiciously-light) | Spark | Easy | 2026-11-10 |
 | [A Faltering Pulse](./practice/spark/a-faltering-pulse) | Spark | Easy | 2026-11-10 |
 | [Busy Enough](./practice/spark/busy-enough) | Spark | Easy | 2026-11-10 |
-| [Average Search Endpoint Latency](./practice/spark/average-search-endpoint-latency) | Spark | Easy | 2026-11-10 |
+| [Still Searching](./practice/spark/still-searching) | Spark | Easy | 2026-11-10 |
 | [Going Long](./practice/spark/going-long) | Spark | Easy | 2026-11-10 |
 | [The Year in Review](./practice/spark/the-year-in-review) | Spark | Medium | 2026-11-10 |
 | [Dead Switches](./practice/spark/dead-switches) | Spark | Easy | 2026-11-10 |
