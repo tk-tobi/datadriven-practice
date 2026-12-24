@@ -241,7 +241,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Smooth Latency](./practice/sql/smooth-latency) | SQL | Hard | 2026-07-19 |
 | [The Path Not Taken](./practice/sql/the-path-not-taken) | SQL | Medium | 2026-07-19 |
 | [Spend and Rank](./practice/sql/spend-and-rank) | SQL | Easy | 2026-07-19 |
-| [Idle Team Members](./practice/sql/idle-team-members) | SQL | Easy | 2026-07-19 |
+| [The No-Shows](./practice/sql/the-no-shows) | SQL | Easy | 2026-07-19 |
 | [Where The Rows Go](./practice/sql/where-the-rows-go) | SQL | Hard | 2026-07-19 |
 | [Fame at the Register](./practice/sql/fame-at-the-register) | SQL | Medium | 2026-07-19 |
 | [Excess Baggage](./practice/sql/excess-baggage) | SQL | Easy | 2026-07-19 |
