@@ -1,8 +1,8 @@
-# The Mirror Test
+# There and Back
 
-*Check if a string reads the same forwards and backwards.*
+*Players swear it reads backward too*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_mirror_test)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/there_and_back)
 
 ## How it went
 

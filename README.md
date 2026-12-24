@@ -177,7 +177,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [The Widest Net](./practice/sql/the-widest-net) | SQL | Medium | 2026-08-10 |
 | [The Gate Keeper](./practice/python/the-gate-keeper) | Python | Hard | 2026-08-09 |
 | [Closing Time](./practice/python/closing-time) | Python | Hard | 2026-08-09 |
-| [The Mirror Test](./practice/python/the-mirror-test) | Python | Medium | 2026-08-07 |
+| [There and Back](./practice/python/there-and-back) | Python | Medium | 2026-08-07 |
 | [Split Payments](./practice/python/split-payments) | Python | Easy | 2026-08-07 |
 | [Two Halves of Yesterday](./practice/python/two-halves-of-yesterday) | Python | Easy | 2026-08-07 |
 | [The Code Expander](./practice/python/the-code-expander) | Python | Easy | 2026-08-07 |
