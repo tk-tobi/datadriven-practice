@@ -140,7 +140,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [The Forgetful Machine](./practice/python/the-forgetful-machine) | Python | Hard | 2026-08-19 |
 | [Nothing Stays Buried](./practice/python/nothing-stays-buried) | Python | Medium | 2026-08-19 |
 | [Return to Sender](./practice/python/return-to-sender) | Python | Medium | 2026-08-19 |
-| [Precision and Recall](./practice/python/precision-and-recall) | Python | Easy | 2026-08-19 |
+| [Crying Fraud](./practice/python/crying-fraud) | Python | Easy | 2026-08-19 |
 | [Tomorrow Before Yesterday](./practice/python/tomorrow-before-yesterday) | Python | Easy | 2026-08-19 |
 | [Try Again Later](./practice/python/try-again-later) | Python | Easy | 2026-08-19 |
 | [The Runner-Up](./practice/python/the-runner-up) | Python | Medium | 2026-08-19 |

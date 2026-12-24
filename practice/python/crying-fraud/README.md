@@ -1,8 +1,8 @@
-# Precision and Recall
+# Crying Fraud
 
-*Precision and recall. Both matter.*
+*Real thieves love a false alarm*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/precision_and_recall)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/crying_fraud)
 
 ## How it went
 
