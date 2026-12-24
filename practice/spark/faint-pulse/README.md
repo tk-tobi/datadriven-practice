@@ -1,8 +1,8 @@
-# Low Uptime Services
+# Faint Pulse
 
-*Underperforming services.*
+*We promised more uptime than this*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/low_uptime_services)
+[Spark · Easy · on DataDriven](https://datadriven.io/problems/faint_pulse)
 
 ## How it went
 

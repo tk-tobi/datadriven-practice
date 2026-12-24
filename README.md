@@ -74,7 +74,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Under Heavy Load](./practice/spark/under-heavy-load) | Spark | Easy | 2026-11-10 |
 | [Largest Single Cloud Cost](./practice/spark/largest-single-cloud-cost) | Spark | Medium | 2026-11-10 |
 | [The Holiday Top Shelf](./practice/spark/the-holiday-top-shelf) | Spark | Hard | 2026-11-10 |
-| [Low Uptime Services](./practice/spark/low-uptime-services) | Spark | Easy | 2026-11-10 |
+| [Faint Pulse](./practice/spark/faint-pulse) | Spark | Easy | 2026-11-10 |
 | [Slow Failures](./practice/spark/slow-failures) | Spark | Easy | 2026-11-10 |
 | [Good Enough to Ship](./practice/spark/good-enough-to-ship) | Spark | Medium | 2026-11-10 |
 | [Roll Call](./practice/spark/roll-call) | Spark | Easy | 2026-11-10 |
