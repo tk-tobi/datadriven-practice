@@ -1,8 +1,8 @@
-# 7-Day Onboarding Conversion
+# Thirty Days to Return
 
-*They joined the test. Did they come back within the month?*
+*A different version won you back*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/7_day_onboarding_conversion)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/thirty_days_to_return)
 
 ## How it went
 
