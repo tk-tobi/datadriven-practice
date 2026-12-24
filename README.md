@@ -195,7 +195,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [The Long Tail](./practice/sql/the-long-tail) | SQL | Medium | 2026-08-07 |
 | [The Quiet Middle](./practice/sql/the-quiet-middle) | SQL | Medium | 2026-08-07 |
 | [Room to Run](./practice/sql/room-to-run) | SQL | Medium | 2026-08-07 |
-| [Spending Range](./practice/sql/spending-range) | SQL | Hard | 2026-08-06 |
+| [Out of Character](./practice/sql/out-of-character) | SQL | Hard | 2026-08-06 |
 | [The Roads In](./practice/sql/the-roads-in) | SQL | Easy | 2026-08-06 |
 | [Double or Nothing](./practice/sql/double-or-nothing) | SQL | Hard | 2026-08-06 |
 | [Closed for Repairs](./practice/python/closed-for-repairs) | Python | Hard | 2026-08-06 |
