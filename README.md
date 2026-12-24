@@ -198,7 +198,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Spending Range](./practice/sql/spending-range) | SQL | Hard | 2026-08-06 |
 | [The Roads In](./practice/sql/the-roads-in) | SQL | Easy | 2026-08-06 |
 | [Double or Nothing](./practice/sql/double-or-nothing) | SQL | Hard | 2026-08-06 |
-| [The Overlap](./practice/python/the-overlap) | Python | Hard | 2026-08-06 |
+| [Closed for Repairs](./practice/python/closed-for-repairs) | Python | Hard | 2026-08-06 |
 | [The Crowded Hour](./practice/sql/the-crowded-hour) | SQL | Hard | 2026-08-03 |
 | [The Upper Rungs](./practice/sql/the-upper-rungs) | SQL | Easy | 2026-07-31 |
 | [The Six Figure Club](./practice/sql/the-six-figure-club) | SQL | Easy | 2026-07-31 |
