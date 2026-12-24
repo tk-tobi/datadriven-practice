@@ -1,8 +1,8 @@
-# Top Endpoint by Power Users
+# A Crowd of One
 
-*Some endpoints draw a crowd.*
+*Our API traffic might be Greg*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/top_endpoint_by_power_users)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/a_crowd_of_one)
 
 ## How it went
 
