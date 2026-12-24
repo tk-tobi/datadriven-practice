@@ -214,7 +214,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Just Below the Top](./practice/sql/just-below-the-top) | SQL | Medium | 2026-07-30 |
 | [The Second Time Around](./practice/sql/the-second-time-around) | SQL | Medium | 2026-07-30 |
 | [Nothing in Between](./practice/sql/nothing-in-between) | SQL | Hard | 2026-07-30 |
-| [Cost Efficiency Variance](./practice/sql/cost-efficiency-variance) | SQL | Hard | 2026-07-28 |
+| [The Usual Damage](./practice/sql/the-usual-damage) | SQL | Hard | 2026-07-28 |
 | [Big Hello, Big Goodbye](./practice/sql/big-hello-big-goodbye) | SQL | Hard | 2026-07-27 |
 | [Tiers of Want](./practice/sql/tiers-of-want) | SQL | Hard | 2026-07-25 |
 | [The Splurge](./practice/sql/the-splurge) | SQL | Easy | 2026-07-23 |

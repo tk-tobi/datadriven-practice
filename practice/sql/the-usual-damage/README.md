@@ -1,8 +1,8 @@
-# Cost Efficiency Variance
+# The Usual Damage
 
-*Cost efficiency varies. By how much?*
+*Normal cloud bills hide wild charges*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/cost_efficiency_variance)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_usual_damage)
 
 ## How it went
 
