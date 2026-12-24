@@ -64,7 +64,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Going Long](./practice/spark/going-long) | Spark | Easy | 2026-11-10 |
 | [The Year in Review](./practice/spark/the-year-in-review) | Spark | Medium | 2026-11-10 |
 | [Dead Switches](./practice/spark/dead-switches) | Spark | Easy | 2026-11-10 |
-| [Targeted Ad Campaigns](./practice/spark/targeted-ad-campaigns) | Spark | Easy | 2026-11-10 |
+| [Paying for Attention](./practice/spark/paying-for-attention) | Spark | Easy | 2026-11-10 |
 | [The Elite](./practice/spark/the-elite) | Spark | Easy | 2026-11-10 |
 | [Standing Room Only](./practice/spark/standing-room-only) | Spark | Easy | 2026-11-10 |
 | [Before the East Goes Dark](./practice/spark/before-the-east-goes-dark) | Spark | Easy | 2026-11-10 |
