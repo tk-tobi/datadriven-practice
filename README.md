@@ -70,7 +70,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Before the East Goes Dark](./practice/spark/before-the-east-goes-dark) | Spark | Easy | 2026-11-10 |
 | [Heavy Lifting](./practice/spark/heavy-lifting) | Spark | Medium | 2026-11-10 |
 | [Taking Its Sweet Time](./practice/spark/taking-its-sweet-time) | Spark | Medium | 2026-11-10 |
-| [Low Throughput Pipelines](./practice/spark/low-throughput-pipelines) | Spark | Medium | 2026-11-10 |
+| [Slim Pickings](./practice/spark/slim-pickings) | Spark | Medium | 2026-11-10 |
 | [Under Heavy Load](./practice/spark/under-heavy-load) | Spark | Easy | 2026-11-10 |
 | [Biggest Cloud in the Sky](./practice/spark/biggest-cloud-in-the-sky) | Spark | Medium | 2026-11-10 |
 | [The Holiday Top Shelf](./practice/spark/the-holiday-top-shelf) | Spark | Hard | 2026-11-10 |
