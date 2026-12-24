@@ -205,7 +205,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Seven Days Later](./practice/sql/seven-days-later) | SQL | Hard | 2026-07-31 |
 | [Then and Now](./practice/sql/then-and-now) | SQL | Hard | 2026-07-30 |
 | [Below the Peaks](./practice/sql/below-the-peaks) | SQL | Medium | 2026-07-30 |
-| [Top Campaign by User Revenue](./practice/sql/top-campaign-by-user-revenue) | SQL | Medium | 2026-07-30 |
+| [Worth the Click](./practice/sql/worth-the-click) | SQL | Medium | 2026-07-30 |
 | [Dirty Tables](./practice/sql/dirty-tables) | SQL | Hard | 2026-07-30 |
 | [Love at First Ad](./practice/sql/love-at-first-ad) | SQL | Medium | 2026-07-30 |
 | [The Final Sale](./practice/sql/the-final-sale) | SQL | Hard | 2026-07-30 |

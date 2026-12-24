@@ -1,8 +1,8 @@
-# Top Campaign by User Revenue
+# Worth the Click
 
-*Which campaign made each user spend the most?*
+*We know which ad got you*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/top_campaign_by_user_revenue)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/worth_the_click)
 
 ## How it went
 
