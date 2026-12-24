@@ -222,7 +222,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Known Associates](./practice/sql/known-associates) | SQL | Easy | 2026-07-23 |
 | [While Supplies Lasted](./practice/sql/while-supplies-lasted) | SQL | Hard | 2026-07-23 |
 | [Battle of the Aisles](./practice/sql/battle-of-the-aisles) | SQL | Medium | 2026-07-23 |
-| [Team Cost Allocation Comparison](./practice/sql/team-cost-allocation-comparison) | SQL | Hard | 2026-07-23 |
+| [Unaccounted For](./practice/sql/unaccounted-for) | SQL | Hard | 2026-07-23 |
 | [Thirty Days to Return](./practice/sql/thirty-days-to-return) | SQL | Hard | 2026-07-22 |
 | [Active User Penetration Rate](./practice/sql/active-user-penetration-rate) | SQL | Medium | 2026-07-22 |
 | [The Notification That Paid Off](./practice/sql/the-notification-that-paid-off) | SQL | Easy | 2026-07-22 |

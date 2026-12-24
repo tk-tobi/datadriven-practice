@@ -1,8 +1,8 @@
-# Team Cost Allocation Comparison
+# Unaccounted For
 
-*Individual spend versus team average.*
+*My team can explain most bills*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/team_cost_allocation_comparison)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/unaccounted_for)
 
 ## How it went
 
