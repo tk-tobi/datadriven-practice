@@ -179,7 +179,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Closing Time](./practice/python/closing-time) | Python | Hard | 2026-08-09 |
 | [The Mirror Test](./practice/python/the-mirror-test) | Python | Medium | 2026-08-07 |
 | [The Merge](./practice/python/the-merge) | Python | Easy | 2026-08-07 |
-| [The List Merger](./practice/python/the-list-merger) | Python | Easy | 2026-08-07 |
+| [Two Halves of Yesterday](./practice/python/two-halves-of-yesterday) | Python | Easy | 2026-08-07 |
 | [The Code Expander](./practice/python/the-code-expander) | Python | Easy | 2026-08-07 |
 | [Carried Forward](./practice/sql/carried-forward) | SQL | Hard | 2026-08-07 |
 | [Deploy Velocity Swings](./practice/sql/deploy-velocity-swings) | SQL | Hard | 2026-08-07 |

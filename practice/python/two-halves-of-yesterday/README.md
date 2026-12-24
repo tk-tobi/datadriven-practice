@@ -1,8 +1,8 @@
-# The List Merger
+# Two Halves of Yesterday
 
-*No shortcuts.*
+*Neither server saw the whole day*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_list_merger)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/two_halves_of_yesterday)
 
 ## How it went
 
