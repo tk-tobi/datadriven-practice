@@ -169,7 +169,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Good Enough to Ship](./practice/sql/good-enough-to-ship) | SQL | Medium | 2026-08-11 |
 | [The Breaking Hours](./practice/sql/the-breaking-hours) | SQL | Hard | 2026-08-11 |
 | [Servers Returning to Origin](./practice/sql/servers-returning-to-origin) | SQL | Medium | 2026-08-11 |
-| [Unmatched Categories](./practice/sql/unmatched-categories) | SQL | Medium | 2026-08-10 |
+| [The Empty Shelves](./practice/sql/the-empty-shelves) | SQL | Medium | 2026-08-10 |
 | [The Switchboard](./practice/sql/the-switchboard) | SQL | Hard | 2026-08-10 |
 | [Steady Money](./practice/sql/steady-money) | SQL | Medium | 2026-08-10 |
 | [Tipping Points](./practice/sql/tipping-points) | SQL | Medium | 2026-08-10 |
