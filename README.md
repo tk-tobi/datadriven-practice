@@ -334,7 +334,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Cast of Characters](./practice/python/cast-of-characters) | Python | Easy | 2026-06-08 |
 | [Seen Enough](./practice/sql/seen-enough) | SQL | Hard | 2026-06-08 |
 | [Where the Money Burns](./practice/sql/where-the-money-burns) | SQL | Easy | 2026-06-08 |
-| [Average Node CPU by Region](./practice/sql/average-node-cpu-by-region) | SQL | Easy | 2026-05-28 |
+| [Critical Company](./practice/sql/critical-company) | SQL | Easy | 2026-05-28 |
 | [Where the Line Breaks](./practice/python/where-the-line-breaks) | Python | Hard | 2026-05-28 |
 | [The Last Few](./practice/python/the-last-few) | Python | Easy | 2026-05-28 |
 | [Birds of a Feather](./practice/python/birds-of-a-feather) | Python | Medium | 2026-05-28 |
