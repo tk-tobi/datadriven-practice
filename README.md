@@ -42,7 +42,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [The Same Stranger](./practice/spark/the-same-stranger) | Spark | Medium | 2026-11-11 |
 | [The Same Stranger](./practice/sql/the-same-stranger) | SQL | Medium | 2026-11-11 |
 | [The Steady Few](./practice/spark/the-steady-few) | Spark | Medium | 2026-11-11 |
-| [The Steady Few](./practice/sql/the-steady-few) | SQL | Medium | 2026-11-11 |
+| [Steady Ground](./practice/sql/steady-ground) | SQL | Medium | 2026-11-11 |
 | [The First Door](./practice/spark/the-first-door) | Spark | Medium | 2026-11-11 |
 | [The First Door](./practice/sql/the-first-door) | SQL | Medium | 2026-11-11 |
 | [The Long Sell](./practice/spark/the-long-sell) | Spark | Medium | 2026-11-11 |
