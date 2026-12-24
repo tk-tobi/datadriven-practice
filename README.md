@@ -55,7 +55,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [The Whole Wish List](./practice/python/the-whole-wish-list) | Python | Medium | 2026-11-11 |
 | [Saving From Scratch](./practice/python/saving-from-scratch) | Python | Easy | 2026-11-11 |
 | [Already Here](./practice/python/already-here) | Python | Easy | 2026-11-11 |
-| [The Ad Ledger](./practice/spark/the-ad-ledger) | Spark | Easy | 2026-11-10 |
+| [Closing Out Spring](./practice/spark/closing-out-spring) | Spark | Easy | 2026-11-10 |
 | [Old Enough to Question](./practice/spark/old-enough-to-question) | Spark | Easy | 2026-11-10 |
 | [Suspiciously Light](./practice/spark/suspiciously-light) | Spark | Easy | 2026-11-10 |
 | [A Faltering Pulse](./practice/spark/a-faltering-pulse) | Spark | Easy | 2026-11-10 |

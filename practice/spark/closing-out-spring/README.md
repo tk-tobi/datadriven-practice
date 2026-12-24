@@ -1,8 +1,8 @@
-# The Ad Ledger
+# Closing Out Spring
 
-*One quarter closed. Nothing on either side of it counts.*
+*The ads you ignored still paid*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/the_ad_ledger)
+[Spark · Easy · on DataDriven](https://datadriven.io/problems/closing_out_spring)
 
 ## How it went
 
