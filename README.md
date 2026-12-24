@@ -139,7 +139,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [The Version Parade](./practice/python/the-version-parade) | Python | Medium | 2026-08-19 |
 | [The Forgetful Machine](./practice/python/the-forgetful-machine) | Python | Hard | 2026-08-19 |
 | [Nothing Stays Buried](./practice/python/nothing-stays-buried) | Python | Medium | 2026-08-19 |
-| [Validate Email](./practice/python/validate-email) | Python | Medium | 2026-08-19 |
+| [Return to Sender](./practice/python/return-to-sender) | Python | Medium | 2026-08-19 |
 | [Precision and Recall](./practice/python/precision-and-recall) | Python | Easy | 2026-08-19 |
 | [Tomorrow Before Yesterday](./practice/python/tomorrow-before-yesterday) | Python | Easy | 2026-08-19 |
 | [Try Again Later](./practice/python/try-again-later) | Python | Easy | 2026-08-19 |

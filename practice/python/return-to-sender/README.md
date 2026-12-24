@@ -1,8 +1,8 @@
-# Validate Email
+# Return to Sender
 
-*Looks like an email. But is it?*
+*That doesn't look like an email*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/validate_email)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/return_to_sender)
 
 ## How it went
 
