@@ -1,8 +1,8 @@
-# Slow Failures
+# Not Worth the Wait
 
-*SRE is hunting for the endpoints that fail slowly enough to burn timeouts.*
+*This API takes its time failing*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/slow_failures)
+[Spark · Easy · on DataDriven](https://datadriven.io/problems/not_worth_the_wait)
 
 ## How it went
 

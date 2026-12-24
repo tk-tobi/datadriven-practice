@@ -75,7 +75,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Biggest Cloud in the Sky](./practice/spark/biggest-cloud-in-the-sky) | Spark | Medium | 2026-11-10 |
 | [The Holiday Top Shelf](./practice/spark/the-holiday-top-shelf) | Spark | Hard | 2026-11-10 |
 | [Faint Pulse](./practice/spark/faint-pulse) | Spark | Easy | 2026-11-10 |
-| [Slow Failures](./practice/spark/slow-failures) | Spark | Easy | 2026-11-10 |
+| [Not Worth the Wait](./practice/spark/not-worth-the-wait) | Spark | Easy | 2026-11-10 |
 | [Good Enough to Ship](./practice/spark/good-enough-to-ship) | Spark | Medium | 2026-11-10 |
 | [Roll Call](./practice/spark/roll-call) | Spark | Easy | 2026-11-10 |
 | [Welcome Wagon](./practice/spark/welcome-wagon) | Spark | Easy | 2026-11-10 |
