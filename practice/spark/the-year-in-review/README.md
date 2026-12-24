@@ -1,8 +1,8 @@
-# Content Published in 2026
+# The Year in Review
 
-*Published back then. Still relevant?*
+*Nothing from 2025 gets a mention*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/content_published_in_year)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/the_year_in_review)
 
 ## How it went
 
