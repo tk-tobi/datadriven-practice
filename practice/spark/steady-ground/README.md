@@ -1,8 +1,8 @@
-# The Steady Few
+# Steady Ground
 
-*Endurance is measured in the hours you hold the line. Rank the regions that keep it.*
+*Only three regions can be trusted*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/the_steady_few)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/steady_ground)
 
 ## How it went
 
