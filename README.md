@@ -243,7 +243,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Spend and Rank](./practice/sql/spend-and-rank) | SQL | Easy | 2026-07-19 |
 | [Idle Team Members](./practice/sql/idle-team-members) | SQL | Easy | 2026-07-19 |
 | [Where The Rows Go](./practice/sql/where-the-rows-go) | SQL | Hard | 2026-07-19 |
-| [Top Recent Sellers](./practice/sql/top-recent-sellers) | SQL | Medium | 2026-07-19 |
+| [Fame at the Register](./practice/sql/fame-at-the-register) | SQL | Medium | 2026-07-19 |
 | [Excess Baggage](./practice/sql/excess-baggage) | SQL | Easy | 2026-07-19 |
 | [Response Buckets](./practice/sql/response-buckets) | SQL | Medium | 2026-07-19 |
 | [Since We Last Shipped](./practice/sql/since-we-last-shipped) | SQL | Hard | 2026-07-19 |
