@@ -347,7 +347,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Mistaken Identities](./practice/python/mistaken-identities) | Python | Easy | 2026-05-26 |
 | [Getting Even](./practice/python/getting-even) | Python | Easy | 2026-05-26 |
 | [Every Last Worker](./practice/sql/every-last-worker) | SQL | Medium | 2026-05-25 |
-| [The Calendar Sort](./practice/python/the-calendar-sort) | Python | Easy | 2026-05-25 |
+| [Days Out of Order](./practice/python/days-out-of-order) | Python | Easy | 2026-05-25 |
 | [Second Fiddle](./practice/sql/second-fiddle) | SQL | Medium | 2026-05-19 |
 | [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-05-19 |
 
