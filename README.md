@@ -97,7 +97,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [The Flagged Months](./practice/sql/the-flagged-months) | SQL | Easy | 2026-11-09 |
 | [Every Door They Opened](./practice/sql/every-door-they-opened) | SQL | Hard | 2026-11-08 |
 | [Break Through](./practice/sql/break-through) | SQL | Hard | 2026-11-08 |
-| [Rapid Retry Detection](./practice/sql/rapid-retry-detection) | SQL | Hard | 2026-10-14 |
+| [Please Try Again](./practice/sql/please-try-again) | SQL | Hard | 2026-10-14 |
 | [Across the Aisles](./practice/sql/across-the-aisles) | SQL | Hard | 2026-10-11 |
 | [Less Than Nothing](./practice/sql/less-than-nothing) | SQL | Easy | 2026-10-09 |
 | [Full Funnel](./practice/sql/full-funnel) | SQL | Medium | 2026-10-09 |
