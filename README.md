@@ -125,7 +125,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [The Dominant Signal](./practice/python/the-dominant-signal) | Python | Medium | 2026-08-25 |
 | [Working Models](./practice/sql/working-models) | SQL | Easy | 2026-08-25 |
 | [Parse Log Line](./practice/python/parse-log-line) | Python | Medium | 2026-08-25 |
-| [Heavy Namespaces](./practice/sql/heavy-namespaces) | SQL | Easy | 2026-08-25 |
+| [Pods in Distress](./practice/sql/pods-in-distress) | SQL | Easy | 2026-08-25 |
 | [The Middleweights](./practice/sql/the-middleweights) | SQL | Easy | 2026-08-25 |
 | [Refused Entry](./practice/python/refused-entry) | Python | Easy | 2026-08-25 |
 | [The Missing Middle](./practice/sql/the-missing-middle) | SQL | Medium | 2026-08-25 |
