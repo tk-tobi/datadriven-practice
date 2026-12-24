@@ -135,7 +135,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Window Shopping](./practice/sql/window-shopping) | SQL | Hard | 2026-08-23 |
 | [The Long Way Back](./practice/sql/the-long-way-back) | SQL | Hard | 2026-08-23 |
 | [Three That Hold](./practice/python/three-that-hold) | Python | Medium | 2026-08-19 |
-| [The Lone Character](./practice/python/the-lone-character) | Python | Easy | 2026-08-19 |
+| [One of a Kind](./practice/python/one-of-a-kind) | Python | Easy | 2026-08-19 |
 | [The Version Parade](./practice/python/the-version-parade) | Python | Medium | 2026-08-19 |
 | [The Forgetful Machine](./practice/python/the-forgetful-machine) | Python | Hard | 2026-08-19 |
 | [Nothing Stays Buried](./practice/python/nothing-stays-buried) | Python | Medium | 2026-08-19 |

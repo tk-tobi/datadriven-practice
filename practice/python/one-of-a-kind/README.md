@@ -1,8 +1,8 @@
-# The Lone Character
+# One of a Kind
 
-*It appeared exactly one time. That made it special.*
+*Being seen twice ruins a letter*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_lone_character)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/one_of_a_kind)
 
 ## How it went
 
