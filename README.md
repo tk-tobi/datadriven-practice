@@ -321,7 +321,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [All Told](./practice/python/all-told) | Python | Easy | 2026-06-09 |
 | [Opposite Ends](./practice/python/opposite-ends) | Python | Easy | 2026-06-09 |
 | [High Water Mark](./practice/python/high-water-mark) | Python | Easy | 2026-06-09 |
-| [Find Mode](./practice/python/find-mode) | Python | Easy | 2026-06-09 |
+| [Repeat Offender](./practice/python/repeat-offender) | Python | Easy | 2026-06-09 |
 | [Above the Rest](./practice/sql/above-the-rest) | SQL | Medium | 2026-06-09 |
 | [Back at the Store](./practice/sql/back-at-the-store) | SQL | Easy | 2026-06-09 |
 | [Nobody's Pager](./practice/sql/nobody-s-pager) | SQL | Easy | 2026-06-09 |
