@@ -1,8 +1,8 @@
-# Session Page View Distance
+# The Return Visit
 
-*How a first visit measures up against the latest.*
+*You stayed longer the first time*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/session_page_view_distance)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_return_visit)
 
 ## How it went
 
