@@ -33,7 +33,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [The Apprentices Still in the Forge](./practice/spark/the-apprentices-still-in-the-forge) | Spark | Easy | 2026-11-13 |
 | [Timeout Status Records](./practice/spark/timeout-status-records) | Spark | Easy | 2026-11-13 |
 | [Nodes in Target Regions](./practice/spark/nodes-in-target-regions) | Spark | Easy | 2026-11-13 |
-| [Low Latency API Calls](./practice/spark/low-latency-api-calls) | Spark | Easy | 2026-11-13 |
+| [Quick to Answer](./practice/spark/quick-to-answer) | Spark | Easy | 2026-11-13 |
 | [Unused Read Tokens](./practice/spark/unused-read-tokens) | Spark | Easy | 2026-11-13 |
 | [The Single Bit](./practice/python/the-single-bit) | Python | Easy | 2026-11-11 |
 | [Speed and Substance](./practice/sql/speed-and-substance) | SQL | Hard | 2026-11-11 |
