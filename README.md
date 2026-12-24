@@ -234,7 +234,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [After These Messages](./practice/sql/after-these-messages) | SQL | Medium | 2026-07-20 |
 | [Two Sides of the Ledger](./practice/sql/two-sides-of-the-ledger) | SQL | Hard | 2026-07-20 |
 | [Back Where We Started](./practice/sql/back-where-we-started) | SQL | Hard | 2026-07-20 |
-| [App Stability by Region](./practice/sql/app-stability-by-region) | SQL | Medium | 2026-07-20 |
+| [Prone to Collapse](./practice/sql/prone-to-collapse) | SQL | Medium | 2026-07-20 |
 | [Honeymoon Phase](./practice/sql/honeymoon-phase) | SQL | Medium | 2026-07-20 |
 | [The Fault Lines](./practice/sql/the-fault-lines) | SQL | Medium | 2026-07-20 |
 | [Loaded Dice](./practice/sql/loaded-dice) | SQL | Hard | 2026-07-20 |
