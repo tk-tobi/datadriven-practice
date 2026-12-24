@@ -219,7 +219,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Tiers of Want](./practice/sql/tiers-of-want) | SQL | Hard | 2026-07-25 |
 | [The Splurge](./practice/sql/the-splurge) | SQL | Easy | 2026-07-23 |
 | [Even the Silent Ones](./practice/sql/even-the-silent-ones) | SQL | Hard | 2026-07-23 |
-| [The Roster](./practice/sql/the-roster) | SQL | Easy | 2026-07-23 |
+| [Known Associates](./practice/sql/known-associates) | SQL | Easy | 2026-07-23 |
 | [While Supplies Lasted](./practice/sql/while-supplies-lasted) | SQL | Hard | 2026-07-23 |
 | [Battle of the Aisles](./practice/sql/battle-of-the-aisles) | SQL | Medium | 2026-07-23 |
 | [Team Cost Allocation Comparison](./practice/sql/team-cost-allocation-comparison) | SQL | Hard | 2026-07-23 |
