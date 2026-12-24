@@ -238,7 +238,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Honeymoon Phase](./practice/sql/honeymoon-phase) | SQL | Medium | 2026-07-20 |
 | [The Fault Lines](./practice/sql/the-fault-lines) | SQL | Medium | 2026-07-20 |
 | [Loaded Dice](./practice/sql/loaded-dice) | SQL | Hard | 2026-07-20 |
-| [Smooth Latency](./practice/sql/smooth-latency) | SQL | Hard | 2026-07-19 |
+| [A Long Memory](./practice/sql/a-long-memory) | SQL | Hard | 2026-07-19 |
 | [The Path Not Taken](./practice/sql/the-path-not-taken) | SQL | Medium | 2026-07-19 |
 | [Playing Favorites](./practice/sql/playing-favorites) | SQL | Easy | 2026-07-19 |
 | [The No-Shows](./practice/sql/the-no-shows) | SQL | Easy | 2026-07-19 |
