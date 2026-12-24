@@ -330,7 +330,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [In Good Standing](./practice/sql/in-good-standing) | SQL | Medium | 2026-06-09 |
 | [Open for Business](./practice/data_modeling/open-for-business) | Data Modeling | Medium | 2026-06-08 |
 | [The Runaway Leader](./practice/python/the-runaway-leader) | Python | Easy | 2026-06-08 |
-| [The Fallback Layer](./practice/python/the-fallback-layer) | Python | Medium | 2026-06-08 |
+| [The Blanks You Left](./practice/python/the-blanks-you-left) | Python | Medium | 2026-06-08 |
 | [Cast of Characters](./practice/python/cast-of-characters) | Python | Easy | 2026-06-08 |
 | [Seen Enough](./practice/sql/seen-enough) | SQL | Hard | 2026-06-08 |
 | [Where the Money Burns](./practice/sql/where-the-money-burns) | SQL | Easy | 2026-06-08 |
