@@ -187,7 +187,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [The Annual Review](./practice/sql/the-annual-review) | SQL | Easy | 2026-08-07 |
 | [Welcome Wagon](./practice/sql/welcome-wagon) | SQL | Easy | 2026-08-07 |
 | [Waiting on Green](./practice/sql/waiting-on-green) | SQL | Easy | 2026-08-07 |
-| [The Vote Tally](./practice/sql/the-vote-tally) | SQL | Easy | 2026-08-07 |
+| [Before the Books Close](./practice/sql/before-the-books-close) | SQL | Easy | 2026-08-07 |
 | [Showing Its Age](./practice/sql/showing-its-age) | SQL | Easy | 2026-08-07 |
 | [The Price of a Glance](./practice/sql/the-price-of-a-glance) | SQL | Medium | 2026-08-07 |
 | [Going Once](./practice/sql/going-once) | SQL | Hard | 2026-08-07 |
