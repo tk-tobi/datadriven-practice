@@ -226,7 +226,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [7-Day Onboarding Conversion](./practice/sql/7-day-onboarding-conversion) | SQL | Hard | 2026-07-22 |
 | [Active User Penetration Rate](./practice/sql/active-user-penetration-rate) | SQL | Medium | 2026-07-22 |
 | [The Notification That Paid Off](./practice/sql/the-notification-that-paid-off) | SQL | Easy | 2026-07-22 |
-| [Service Uptime Minutes](./practice/sql/service-uptime-minutes) | SQL | Hard | 2026-07-22 |
+| [Still Ringing at Midnight](./practice/sql/still-ringing-at-midnight) | SQL | Hard | 2026-07-22 |
 | [Earning Their Keep](./practice/sql/earning-their-keep) | SQL | Hard | 2026-07-22 |
 | [Heavy Ad Exposure](./practice/sql/heavy-ad-exposure) | SQL | Medium | 2026-07-21 |
 | [Age of Discovery](./practice/sql/age-of-discovery) | SQL | Hard | 2026-07-20 |

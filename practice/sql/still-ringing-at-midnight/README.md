@@ -1,8 +1,8 @@
-# Service Uptime Minutes
+# Still Ringing at Midnight
 
-*Status changed. How long was it actually up?*
+*The alarm went off days ago*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/service_uptime_minutes)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/still_ringing_at_midnight)
 
 ## How it went
 
