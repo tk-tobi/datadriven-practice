@@ -1,8 +1,8 @@
-# Consecutive Cost Growth Periods
+# Head in the Clouds
 
-*The bill kept climbing. Find out when, and for how long.*
+*Our cloud bill won't stop climbing*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/consecutive_cost_growth_periods)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/head_in_the_clouds)
 
 ## How it went
 
