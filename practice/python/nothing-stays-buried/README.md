@@ -1,8 +1,8 @@
-# The Deep Config
+# Nothing Stays Buried
 
-*Every setting has a path. Trace it down to the value.*
+*Deployment knows where your settings live*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_deep_config)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/nothing_stays_buried)
 
 ## How it went
 
