@@ -35,7 +35,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Nodes in Target Regions](./practice/spark/nodes-in-target-regions) | Spark | Easy | 2026-11-13 |
 | [Quick to Answer](./practice/spark/quick-to-answer) | Spark | Easy | 2026-11-13 |
 | [Unused Read Tokens](./practice/spark/unused-read-tokens) | Spark | Easy | 2026-11-13 |
-| [The Single Bit](./practice/python/the-single-bit) | Python | Easy | 2026-11-11 |
+| [Raised by Twos](./practice/python/raised-by-twos) | Python | Easy | 2026-11-11 |
 | [Speed and Substance](./practice/sql/speed-and-substance) | SQL | Hard | 2026-11-11 |
 | [Famous Last Words](./practice/sql/famous-last-words) | SQL | Medium | 2026-11-11 |
 | [The Shape of the Year](./practice/sql/the-shape-of-the-year) | SQL | Medium | 2026-11-11 |

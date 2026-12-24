@@ -1,8 +1,8 @@
-# The Single Bit
+# Raised by Twos
 
-*One particular pattern hides in plain sight.*
+*6 looked like one of us*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_single_bit)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/raised_by_twos)
 
 ## How it went
 
