@@ -306,7 +306,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [No Familiar Faces](./practice/python/no-familiar-faces) | Python | Medium | 2026-06-12 |
 | [Rock Bottom](./practice/sql/rock-bottom) | SQL | Medium | 2026-06-12 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-06-12 |
-| [Annual Cloud Spend](./practice/sql/annual-cloud-spend) | SQL | Easy | 2026-06-12 |
+| [The Cloud Years](./practice/sql/the-cloud-years) | SQL | Easy | 2026-06-12 |
 | [Turned Away](./practice/sql/turned-away) | SQL | Hard | 2026-06-12 |
 | [Fame and Fortune](./practice/sql/fame-and-fortune) | SQL | Easy | 2026-06-12 |
 | [No Rest for Runners](./practice/sql/no-rest-for-runners) | SQL | Easy | 2026-06-12 |
