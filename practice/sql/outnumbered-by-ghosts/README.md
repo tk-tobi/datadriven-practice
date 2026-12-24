@@ -1,8 +1,8 @@
-# Top Identified Event Types
+# Outnumbered by Ghosts
 
-*Busy is easy. Busy and known is the list that matters.*
+*Some clicks came without a person*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/top_identified_event_types)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/outnumbered_by_ghosts)
 
 ## How it went
 
