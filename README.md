@@ -245,7 +245,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Where The Rows Go](./practice/sql/where-the-rows-go) | SQL | Hard | 2026-07-19 |
 | [Fame at the Register](./practice/sql/fame-at-the-register) | SQL | Medium | 2026-07-19 |
 | [Excess Baggage](./practice/sql/excess-baggage) | SQL | Easy | 2026-07-19 |
-| [Response Buckets](./practice/sql/response-buckets) | SQL | Medium | 2026-07-19 |
+| [Fast Enough](./practice/sql/fast-enough) | SQL | Medium | 2026-07-19 |
 | [Since We Last Shipped](./practice/sql/since-we-last-shipped) | SQL | Hard | 2026-07-19 |
 | [The Company You Keep](./practice/sql/the-company-you-keep) | SQL | Hard | 2026-07-19 |
 | [Love and Loathing](./practice/sql/love-and-loathing) | SQL | Medium | 2026-07-19 |
