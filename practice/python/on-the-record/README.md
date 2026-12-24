@@ -1,8 +1,8 @@
-# Parse Log Line
+# On the Record
 
-*One line. A dozen fields hidden inside.*
+*The app swears it warned us*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/parse_log_line)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/on_the_record)
 
 ## How it went
 
