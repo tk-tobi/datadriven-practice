@@ -308,7 +308,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-06-12 |
 | [Annual Cloud Spend](./practice/sql/annual-cloud-spend) | SQL | Easy | 2026-06-12 |
 | [Turned Away](./practice/sql/turned-away) | SQL | Hard | 2026-06-12 |
-| [Campaigns With Most Clicks](./practice/sql/campaigns-with-most-clicks) | SQL | Easy | 2026-06-12 |
+| [Fame and Fortune](./practice/sql/fame-and-fortune) | SQL | Easy | 2026-06-12 |
 | [No Rest for Runners](./practice/sql/no-rest-for-runners) | SQL | Easy | 2026-06-12 |
 | [The Honor Roll](./practice/sql/the-honor-roll) | SQL | Hard | 2026-06-12 |
 | [The Middle Shelf](./practice/sql/the-middle-shelf) | SQL | Easy | 2026-06-12 |
