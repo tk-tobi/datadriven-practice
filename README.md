@@ -68,7 +68,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [The Elite](./practice/spark/the-elite) | Spark | Easy | 2026-11-10 |
 | [Compute Nodes in Key Regions](./practice/spark/compute-nodes-in-key-regions) | Spark | Easy | 2026-11-10 |
 | [US-East KV Store Entries](./practice/spark/us-east-kv-store-entries) | Spark | Easy | 2026-11-10 |
-| [High Volume Batch Jobs](./practice/spark/high-volume-batch-jobs) | Spark | Medium | 2026-11-10 |
+| [Heavy Lifting](./practice/spark/heavy-lifting) | Spark | Medium | 2026-11-10 |
 | [Taking Its Sweet Time](./practice/spark/taking-its-sweet-time) | Spark | Medium | 2026-11-10 |
 | [Low Throughput Pipelines](./practice/spark/low-throughput-pipelines) | Spark | Medium | 2026-11-10 |
 | [Under Heavy Load](./practice/spark/under-heavy-load) | Spark | Easy | 2026-11-10 |
