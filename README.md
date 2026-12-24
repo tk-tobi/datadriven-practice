@@ -186,7 +186,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Under the Same Name](./practice/sql/under-the-same-name) | SQL | Easy | 2026-08-07 |
 | [The Annual Review](./practice/sql/the-annual-review) | SQL | Easy | 2026-08-07 |
 | [Welcome Wagon](./practice/sql/welcome-wagon) | SQL | Easy | 2026-08-07 |
-| [Average Build Duration by Repo](./practice/sql/average-build-duration-by-repo) | SQL | Easy | 2026-08-07 |
+| [Waiting on Green](./practice/sql/waiting-on-green) | SQL | Easy | 2026-08-07 |
 | [The Vote Tally](./practice/sql/the-vote-tally) | SQL | Easy | 2026-08-07 |
 | [Showing Its Age](./practice/sql/showing-its-age) | SQL | Easy | 2026-08-07 |
 | [The Price of a Glance](./practice/sql/the-price-of-a-glance) | SQL | Medium | 2026-08-07 |
