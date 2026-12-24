@@ -112,7 +112,7 @@ Scored work from [DataDriven](https://datadriven.io/u/tk-tobi), committed here a
 | [Top Endpoint by Power Users](./practice/sql/top-endpoint-by-power-users) | SQL | Hard | 2026-09-20 |
 | [Past the Threshold](./practice/sql/past-the-threshold) | SQL | Easy | 2026-09-04 |
 | [The Generous Ones](./practice/python/the-generous-ones) | Python | Medium | 2026-09-01 |
-| [Rename Keys](./practice/python/rename-keys) | Python | Easy | 2026-09-01 |
+| [Under an Alias](./practice/python/under-an-alias) | Python | Easy | 2026-09-01 |
 | [The Gap Between Neighbors](./practice/sql/the-gap-between-neighbors) | SQL | Hard | 2026-09-01 |
 | [Off the Charts](./practice/sql/off-the-charts) | SQL | Easy | 2026-09-01 |
 | [The Holiday Top Shelf](./practice/sql/the-holiday-top-shelf) | SQL | Hard | 2026-09-01 |

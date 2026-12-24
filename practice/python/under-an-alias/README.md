@@ -1,8 +1,8 @@
-# Rename Keys
+# Under an Alias
 
-*Old names out. New names in.*
+*Names were changed to protect nobody*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/rename_keys)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/under_an_alias)
 
 ## How it went
 
