@@ -1,6 +1,6 @@
 # The Switchboard
 
-*On or off. Every flag at a glance.*
+*Last one out left something on*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/the_switchboard)
 
