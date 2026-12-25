@@ -1,6 +1,6 @@
 # The Version Parade
 
-*1.0 before 2.0. Don't let the dots confuse you.*
+*Version 10 cut ahead of two*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/the_version_parade)
 
