@@ -1,6 +1,6 @@
 # What's Left Standing
 
-*They only meet head-on, and only mass decides who keeps going.*
+*Something heavier is headed this way*
 
 [Python · Hard · on DataDriven](https://datadriven.io/problems/what_s_left_standing)
 
