@@ -1,6 +1,6 @@
 # Welcome Wagon
 
-*How many signed up this year?*
+*Look who 2025 dragged in*
 
 [Spark · Easy · on DataDriven](https://datadriven.io/problems/welcome_wagon)
 
