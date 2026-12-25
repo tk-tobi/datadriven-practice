@@ -1,6 +1,6 @@
 # Speed and Substance
 
-*When a run takes longer, is it moving more rows or just stalling?*
+*Good work takes time supposedly*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/speed_and_substance)
 
