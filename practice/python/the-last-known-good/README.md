@@ -1,6 +1,6 @@
 # The Last Known Good
 
-*When a column goes quiet, its last reading keeps standing.*
+*A dead sensor keeps reporting in*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/the_last_known_good)
 
