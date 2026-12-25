@@ -1,6 +1,6 @@
 # The Company You Keep
 
-*Only experiments with a crowd count. Find the Friday sessions they drove.*
+*Lonely guinea pigs get Fridays off*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/the_company_you_keep)
 
