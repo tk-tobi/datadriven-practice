@@ -1,6 +1,6 @@
 # Three That Hold
 
-*Not every triangle is a triangle.*
+*Every triangle fears the long rod*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/three_that_hold)
 
