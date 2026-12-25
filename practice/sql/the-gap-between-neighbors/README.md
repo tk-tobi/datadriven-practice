@@ -1,6 +1,6 @@
 # The Gap Between Neighbors
 
-*Same region, and still they disagree.*
+*Both look healthy but one lags*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/the_gap_between_neighbors)
 
