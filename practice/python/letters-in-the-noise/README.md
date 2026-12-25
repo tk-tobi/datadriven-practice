@@ -1,6 +1,6 @@
 # Letters in the Noise
 
-*Case and punctuation are distractions. Find what each letter really weighs.*
+*No honest review has many Qs*
 
 [Python · Hard · on DataDriven](https://datadriven.io/problems/letters_in_the_noise)
 
