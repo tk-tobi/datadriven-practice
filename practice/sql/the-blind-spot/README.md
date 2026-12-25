@@ -1,6 +1,6 @@
 # The Blind Spot
 
-*Pages they haven't discovered yet.*
+*Two coworkers saw what you missed*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/the_blind_spot)
 
