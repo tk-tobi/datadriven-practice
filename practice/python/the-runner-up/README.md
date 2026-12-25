@@ -1,6 +1,6 @@
 # The Runner-Up
 
-*Not the winner. The one just behind it.*
+*Everyone who beat you tied*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/the_runner_up)
 
