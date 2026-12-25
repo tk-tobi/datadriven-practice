@@ -1,6 +1,6 @@
 # Try Again Later
 
-*The last two waits teamed up*
+*The last 2 waits teamed up*
 
 [Python · Easy · on DataDriven](https://datadriven.io/problems/try_again_later)
 
