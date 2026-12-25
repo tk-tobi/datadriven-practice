@@ -1,6 +1,6 @@
 # Back to Back
 
-*Windows stacked on windows. Find the real spans.*
+*Your 5 meetings are really one*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/back_to_back)
 
