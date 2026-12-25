@@ -1,6 +1,6 @@
 # The Notification That Paid Off
 
-*The message went out to thousands. A smaller number actually bit.*
+*Until then she only bought socks*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/the_notification_that_paid_off)
 
