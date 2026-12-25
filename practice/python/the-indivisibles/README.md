@@ -1,6 +1,6 @@
 # The Indivisibles
 
-*Numbers that yield only to themselves.*
+*Only one of them is even*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/the_indivisibles)
 
