@@ -1,6 +1,6 @@
 # The Gate Keeper
 
-*Not all openings have a closing.*
+*Arriving in pairs is not enough*
 
 [Python · Hard · on DataDriven](https://datadriven.io/problems/the_gate_keeper)
 
