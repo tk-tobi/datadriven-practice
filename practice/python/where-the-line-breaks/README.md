@@ -1,6 +1,6 @@
 # Where the Line Breaks
 
-*Every batch has a last piece. Mark it right.*
+*Too many logs for one trip*
 
 [Python · Hard · on DataDriven](https://datadriven.io/problems/where_the_line_breaks)
 
