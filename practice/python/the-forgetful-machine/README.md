@@ -1,6 +1,6 @@
 # The Forgetful Machine
 
-*It remembers everything, until it does not.*
+*Remembering you means forgetting someone else*
 
 [Python · Hard · on DataDriven](https://datadriven.io/problems/the_forgetful_machine)
 
