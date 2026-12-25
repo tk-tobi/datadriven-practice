@@ -1,6 +1,6 @@
 # All at Once
 
-*Two databases. One direction. No data left behind.*
+*Most of it never needed moving*
 
 [Pipeline Architecture · Easy · on DataDriven](https://datadriven.io/problems/all_at_once)
 
