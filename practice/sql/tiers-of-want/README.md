@@ -1,6 +1,6 @@
 # Tiers of Want
 
-*In each category, some carts weigh more than others. Sort the shoppers by what they spend.*
+*Big spenders get demoted between aisles*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/tiers_of_want)
 
