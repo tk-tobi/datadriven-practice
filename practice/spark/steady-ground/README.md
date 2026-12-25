@@ -1,6 +1,6 @@
 # Steady Ground
 
-*Only three regions can be trusted*
+*Only 3 regions can be trusted*
 
 [Spark · Medium · on DataDriven](https://datadriven.io/problems/steady_ground)
 
