@@ -1,6 +1,6 @@
 # Honeymoon Phase
 
-*Every signup class starts hot. Which ones spend the year they arrive?*
+*New customers swear this is forever*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/honeymoon_phase)
 
