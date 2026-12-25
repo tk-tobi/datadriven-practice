@@ -1,6 +1,6 @@
 # The Infection Spread
 
-*It starts with one, and then it spreads.*
+*One bad apple has 4 neighbors*
 
 [Python · Hard · on DataDriven](https://datadriven.io/problems/the_infection_spread)
 
