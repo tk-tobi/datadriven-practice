@@ -1,6 +1,6 @@
 # The Listeners
 
-*Subscribers show up, listen, and sometimes leave.*
+*Good luck unsubscribing just once*
 
 [Python · Hard · on DataDriven](https://datadriven.io/problems/the_listeners)
 
