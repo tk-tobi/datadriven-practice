@@ -1,6 +1,6 @@
 # The Long Way Back
 
-*Some services fell apart and clawed their way back. Find them, and measure the climb.*
+*Even dying servers get a comeback*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/the_long_way_back)
 
