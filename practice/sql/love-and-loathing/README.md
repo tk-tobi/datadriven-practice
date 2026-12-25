@@ -1,6 +1,6 @@
 # Love and Loathing
 
-*Some teams champion the flag. Others would kill it.*
+*Most loved marries least wanted*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/love_and_loathing)
 
