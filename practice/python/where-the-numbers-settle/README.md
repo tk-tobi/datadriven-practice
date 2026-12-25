@@ -1,6 +1,6 @@
 # Where the Numbers Settle
 
-*The answer moves with the data.*
+*Your average remembers every bad day*
 
 [Python · Hard · on DataDriven](https://datadriven.io/problems/where_the_numbers_settle)
 
