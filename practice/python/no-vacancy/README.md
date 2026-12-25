@@ -1,6 +1,6 @@
 # No Vacancy
 
-*Two meetings walk into one room*
+*2 meetings walk into one room*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/no_vacancy)
 
