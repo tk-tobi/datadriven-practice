@@ -1,6 +1,6 @@
 # Where They Part
 
-*They all start the same way. How far?*
+*One letter came between them*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/where_they_part)
 
