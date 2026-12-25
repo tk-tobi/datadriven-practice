@@ -1,6 +1,6 @@
 # Two Sides of the Ledger
 
-*2 cost tables, one region. Which way does the balance tip?*
+*Some months the cloud bill wins*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/two_sides_of_the_ledger)
 
