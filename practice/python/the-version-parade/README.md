@@ -1,6 +1,6 @@
 # The Version Parade
 
-*Version 10 cut ahead of two*
+*Version 10 cut ahead of 9*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/the_version_parade)
 
