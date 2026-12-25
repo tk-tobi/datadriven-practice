@@ -1,6 +1,6 @@
 # Time Served
 
-*The tokens still in service each carry a history; measure how far it stretches, scope by scope.*
+*Access granted years ago still works*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/time_served)
 
