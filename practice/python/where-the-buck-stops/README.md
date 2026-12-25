@@ -1,6 +1,6 @@
 # Where the Buck Stops
 
-*A pile of reporting lines, no order to them. Somewhere in the bag sits the one with no boss.*
+*Somebody here has no boss*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/where_the_buck_stops)
 
