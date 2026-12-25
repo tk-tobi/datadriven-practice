@@ -1,6 +1,6 @@
 # The Unbroken Line
 
-*The longest stretch that never repeats itself.*
+*7 sneaks back in as 007*
 
 [Python · Hard · on DataDriven](https://datadriven.io/problems/the_unbroken_line)
 
