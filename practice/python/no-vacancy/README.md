@@ -1,6 +1,6 @@
 # No Vacancy
 
-*Every booking needs a room. Find the busiest moment.*
+*Two meetings walk into one room*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/no_vacancy)
 
