@@ -1,6 +1,6 @@
 # Round and Round They Go
 
-*Each face waits its turn as the wheel comes back around.*
+*Twins vanish in the wrong box*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/round_and_round_they_go)
 
