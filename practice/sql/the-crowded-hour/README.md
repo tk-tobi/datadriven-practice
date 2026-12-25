@@ -1,6 +1,6 @@
 # The Crowded Hour
 
-*Every device type has a moment when the room is fullest. Find it.*
+*Even the tablet was popular once*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/the_crowded_hour)
 
