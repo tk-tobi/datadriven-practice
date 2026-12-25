@@ -1,6 +1,6 @@
 # Who Stayed
 
-*Day after day after day. Who kept coming back?*
+*Miss one month and start over*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/who_stayed)
 
