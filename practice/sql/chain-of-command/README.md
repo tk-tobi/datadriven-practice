@@ -1,6 +1,6 @@
 # Chain of Command
 
-*The tree runs deep. Trace every branch back to the top.*
+*Even your boss's boss reports upstairs*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/chain_of_command)
 
