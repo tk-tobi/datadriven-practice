@@ -1,6 +1,6 @@
 # Closing Time
 
-*Every bracket you open is a promise. Check that the parser keeps all of them.*
+*Curly is not leaving with Square*
 
 [Python · Hard · on DataDriven](https://datadriven.io/problems/closing_time)
 
