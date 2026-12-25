@@ -1,6 +1,6 @@
 # Loaded Dice
 
-*Are we betting bigger on every new flag?*
+*New features get all the luck*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/loaded_dice)
 
