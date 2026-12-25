@@ -1,6 +1,6 @@
 # First Light
 
-*Every repo has a scrappy stretch before its first green build. See who was shipping then, and how big their changes were.*
+*Every repo was broken once*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/first_light)
 
