@@ -1,6 +1,6 @@
 # The Shifting Standard
 
-*A benchmark in motion.*
+*Normal was colder this morning*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/the_shifting_standard)
 
