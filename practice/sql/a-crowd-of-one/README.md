@@ -2,7 +2,7 @@
 
 *Our API traffic might be Greg*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/a_crowd_of_one)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/a_crowd_of_one)
 
 ## How it went
 
