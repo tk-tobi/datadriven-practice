@@ -1,6 +1,6 @@
 # Love and Loathing
 
-*Most loved marries least wanted*
+*One name both loved and loathed*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/love_and_loathing)
 
