@@ -2,7 +2,7 @@
 
 *Our cloud bill won't stop climbing*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/head_in_the_clouds)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/head_in_the_clouds)
 
 ## How it went
 
