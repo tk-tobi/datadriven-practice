@@ -2,7 +2,7 @@
 
 *Until then she only bought socks*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_notification_that_paid_off)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_notification_that_paid_off)
 
 ## How it went
 
